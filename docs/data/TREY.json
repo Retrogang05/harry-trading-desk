@@ -6,7 +6,7 @@
     "description": "Holds TQQQ only while QQQ is above its 200-day average; sizes up when the short-term trend confirms. Signals on QQQ, execution on TQQQ.",
     "accent": "#6f8fae"
   },
-  "scan_date": "2026-11-28T10:39:41.554253",
+  "scan_date": "2026-12-01T19:37:08.792330",
   "context": [
     {
       "label": "State",
@@ -38,7 +38,7 @@
     },
     {
       "label": "RSI alert (>80)",
-      "value": "quiet \u00b7 44"
+      "value": "quiet \u00b7 49"
     }
   ],
   "groups": {
@@ -52,7 +52,7 @@
     {
       "rank": 1,
       "symbol": "TQQQ",
-      "price": 48.85,
+      "price": 52.99,
       "score": 0,
       "strategy": "Trend gate \u00b7 OUT",
       "dimensions": [
@@ -75,7 +75,7 @@
         "fast": 0
       },
       "setup": {
-        "label": "OUT since 2026-11-13 \u00b7 QQQ 650.99 \u00b7 book 1/6 (reference, not used for state)",
+        "label": "OUT since 2026-11-13 \u00b7 QQQ 669.18 \u00b7 book 1/6 (reference, not used for state)",
         "fields": [
           {
             "label": "State",
@@ -84,7 +84,7 @@
           },
           {
             "label": "Gate 200d",
-            "value": "-4.7%",
+            "value": "-2.1%",
             "tone": "neg"
           },
           {
@@ -99,7 +99,7 @@
           },
           {
             "label": "> 225d",
-            "value": "\u2717 -3.6%",
+            "value": "\u2717 -1.0%",
             "tone": "neg"
           },
           {
@@ -114,22 +114,22 @@
           },
           {
             "label": "RSI > 50",
-            "value": "\u2717 44",
+            "value": "\u2717 49",
             "tone": "neg"
           },
           {
             "label": "MACD",
-            "value": "\u2717 <sig <0",
+            "value": "\u2717 <0",
             "tone": "neg"
           },
           {
             "label": "Season",
-            "value": "\u2713 Nov \u00b7 fav",
+            "value": "\u2713 Dec \u00b7 fav",
             "tone": "pos"
           },
           {
             "label": "RSI > 80 alert",
-            "value": "quiet \u00b7 44",
+            "value": "quiet \u00b7 49",
             "tone": null
           }
         ]
@@ -138,7 +138,7 @@
         {
           "key": "rsi_overbought",
           "label": "RSI > 80",
-          "value": 44.0,
+          "value": 49.4,
           "active": false
         }
       ],
@@ -150,7 +150,7 @@
             "key": "sma225",
             "label": "> 225d",
             "met": false,
-            "detail": "-3.6%"
+            "detail": "-1.0%"
           },
           {
             "key": "stack",
@@ -168,27 +168,25 @@
             "key": "rsi",
             "label": "RSI > 50",
             "met": false,
-            "detail": "44"
+            "detail": "49"
           },
           {
             "key": "macd",
             "label": "MACD",
             "met": false,
-            "detail": "<sig <0"
+            "detail": "<0"
           },
           {
             "key": "seasonal",
             "label": "Season",
             "met": true,
-            "detail": "Nov \u00b7 fav"
+            "detail": "Dec \u00b7 fav"
           }
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]",
       "history": {
         "dates": [
-          "2026-08-31",
-          "2026-09-01",
           "2026-09-02",
           "2026-09-03",
           "2026-09-04",
@@ -249,11 +247,11 @@
           "2026-11-23",
           "2026-11-24",
           "2026-11-25",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01"
         ],
         "closes": [
-          71.78,
-          69.02,
           69.47,
           71.89,
           72.23,
@@ -314,11 +312,11 @@
           49.1,
           46.19,
           45.28,
-          48.85
+          48.85,
+          50.37,
+          52.99
         ],
         "sma200": [
-          60.87,
-          60.94,
           61.03,
           61.13,
           61.24,
@@ -379,7 +377,9 @@
           65.47,
           65.44,
           65.41,
-          65.4
+          65.4,
+          65.41,
+          65.44
         ]
       }
     }
