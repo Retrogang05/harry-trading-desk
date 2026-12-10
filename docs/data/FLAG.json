@@ -6,7 +6,7 @@
     "description": "Well-formed bull flags: forming flags with trigger and stop, and breakouts on volume with a trade.",
     "accent": "#a87f9a"
   },
-  "scan_date": "2026-12-09T14:27:16.919771",
+  "scan_date": "2026-12-10T16:32:53.246330",
   "dimensions": [
     {
       "key": "breakout",
@@ -40,7 +40,7 @@
   "context": [
     {
       "label": "Data as of",
-      "value": "2026-12-08"
+      "value": "2026-12-10"
     },
     {
       "label": "Universe",
@@ -74,8 +74,8 @@
   "opportunities": [
     {
       "symbol": "FUN",
-      "price": 10.930000305175781,
-      "score": 33,
+      "price": 10.75,
+      "score": 37,
       "strategy": "Flag forming",
       "signal_state": "forming",
       "signal_label": "Forming",
@@ -103,30 +103,30 @@
       ],
       "breakdown": {
         "breakout": 0,
-        "dry": 14,
+        "dry": 18,
         "shallow": 7,
         "pole": 12
       },
       "indexes": [
         "IWM"
       ],
-      "day_move_pct": -2.93,
+      "day_move_pct": -2.36,
       "flag": {
         "pole_top": 12.3100004196167,
         "pole_low": 6.599999904632568,
         "pole_pct": 86.5,
-        "length": 6,
+        "length": 7,
         "flag_low": 10.680000305175781,
         "retrace": 28.5,
-        "vol_ratio": 56.4,
-        "trigger": 12.052999973297107,
-        "started": "2026-11-24",
+        "vol_ratio": 52.0,
+        "trigger": 12.12428583417621,
+        "started": "2026-11-25",
         "top_date": "2026-11-16"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 12.052999973297107,
+          "value": 12.12428583417621,
           "tone": "neutral"
         },
         {
@@ -137,7 +137,7 @@
       ],
       "setup": {
         "title": "Flag",
-        "label": "87% pole \u00b7 6-session flag \u00b7 29% pullback on 56% of pole volume",
+        "label": "87% pole \u00b7 7-session flag \u00b7 29% pullback on 52% of pole volume",
         "fields": [
           {
             "label": "Exit",
@@ -145,11 +145,11 @@
           },
           {
             "label": "Trigger",
-            "value": "$12.05"
+            "value": "$12.12"
           },
           {
             "label": "To trigger",
-            "value": "+10.3%",
+            "value": "+12.8%",
             "tone": null
           },
           {
@@ -167,7 +167,7 @@
           },
           {
             "label": "Flag",
-            "value": "6 sessions"
+            "value": "7 sessions"
           },
           {
             "label": "Pullback",
@@ -175,20 +175,20 @@
           },
           {
             "label": "Flag volume",
-            "value": "56% of pole"
+            "value": "52% of pole"
           },
           {
             "label": "Today volume",
-            "value": "0.5x avg",
+            "value": "0.1x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "2.3% to stop"
+            "value": "0.7% to stop"
           },
           {
             "label": "Today",
-            "value": "-2.9%",
+            "value": "-2.4%",
             "tone": "neg"
           }
         ]
@@ -196,8 +196,6 @@
       "rank": 1,
       "history": {
         "dates": [
-          "2026-09-10",
-          "2026-09-11",
           "2026-09-14",
           "2026-09-15",
           "2026-09-16",
@@ -258,11 +256,11 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
         ],
         "closes": [
-          13.67,
-          13.12,
           13.18,
           12.73,
           12.37,
@@ -323,11 +321,11 @@
           11.81,
           12.1,
           11.26,
-          10.93
+          10.93,
+          11.01,
+          10.75
         ],
         "sma200": [
-          17.76,
-          17.76,
           17.75,
           17.74,
           17.73,
@@ -388,336 +386,17 @@
           16.17,
           16.14,
           16.11,
-          16.08
-        ]
-      },
-      "reasoning": "[reasoning unavailable: API error 400]"
-    },
-    {
-      "symbol": "ANF",
-      "price": 179.5,
-      "score": 22,
-      "strategy": "Flag forming",
-      "signal_state": "forming",
-      "signal_label": "Forming",
-      "dimensions": [
-        {
-          "key": "breakout",
-          "label": "Broke out",
-          "max": 25
-        },
-        {
-          "key": "dry",
-          "label": "Volume dry-up",
-          "max": 30
-        },
-        {
-          "key": "shallow",
-          "label": "Shallow pullback",
-          "max": 25
-        },
-        {
-          "key": "pole",
-          "label": "Pole strength",
-          "max": 20
-        }
-      ],
-      "breakdown": {
-        "breakout": 0,
-        "dry": 13,
-        "shallow": 4,
-        "pole": 5
-      },
-      "indexes": [
-        "IWM"
-      ],
-      "day_move_pct": -0.39,
-      "flag": {
-        "pole_top": 193.47999572753906,
-        "pole_low": 136.3000030517578,
-        "pole_pct": 42.0,
-        "length": 5,
-        "flag_low": 174.64999389648438,
-        "retrace": 32.9,
-        "vol_ratio": 56.8,
-        "trigger": 184.43000793457009,
-        "started": "2026-12-08",
-        "top_date": "2026-12-01"
-      },
-      "chart_levels": [
-        {
-          "label": "Trigger",
-          "value": 184.43000793457009,
-          "tone": "neutral"
-        },
-        {
-          "label": "Flag low",
-          "value": 174.64999389648438,
-          "tone": "neg"
-        }
-      ],
-      "setup": {
-        "title": "Flag",
-        "label": "42% pole \u00b7 5-session flag \u00b7 33% pullback on 57% of pole volume",
-        "fields": [
-          {
-            "label": "Exit",
-            "value": "watch: no trade until breakout"
-          },
-          {
-            "label": "Trigger",
-            "value": "$184.43"
-          },
-          {
-            "label": "To trigger",
-            "value": "+2.7%",
-            "tone": null
-          },
-          {
-            "label": "Stop (flag low)",
-            "value": "$174.65",
-            "tone": "neg"
-          },
-          {
-            "label": "Pole",
-            "value": "+42% \u00b7 5.5 ATR"
-          },
-          {
-            "label": "Pole top",
-            "value": "$193.48"
-          },
-          {
-            "label": "Flag",
-            "value": "5 sessions"
-          },
-          {
-            "label": "Pullback",
-            "value": "33% of pole"
-          },
-          {
-            "label": "Flag volume",
-            "value": "57% of pole"
-          },
-          {
-            "label": "Today volume",
-            "value": "0.5x avg",
-            "tone": null
-          },
-          {
-            "label": "Risk",
-            "value": "2.7% to stop"
-          },
-          {
-            "label": "Today",
-            "value": "-0.4%",
-            "tone": "neg"
-          }
-        ]
-      },
-      "rank": 2,
-      "history": {
-        "dates": [
-          "2026-09-10",
-          "2026-09-11",
-          "2026-09-14",
-          "2026-09-15",
-          "2026-09-16",
-          "2026-09-17",
-          "2026-09-18",
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
-          "2026-09-24",
-          "2026-09-25",
-          "2026-09-28",
-          "2026-09-29",
-          "2026-09-30",
-          "2026-10-01",
-          "2026-10-02",
-          "2026-10-05",
-          "2026-10-06",
-          "2026-10-07",
-          "2026-10-08",
-          "2026-10-09",
-          "2026-10-12",
-          "2026-10-13",
-          "2026-10-14",
-          "2026-10-15",
-          "2026-10-16",
-          "2026-10-19",
-          "2026-10-20",
-          "2026-10-21",
-          "2026-10-22",
-          "2026-10-23",
-          "2026-10-26",
-          "2026-10-27",
-          "2026-10-28",
-          "2026-10-29",
-          "2026-10-30",
-          "2026-11-02",
-          "2026-11-03",
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08"
-        ],
-        "closes": [
-          142.9,
-          145.2,
-          140.6,
-          135.2,
-          139.9,
-          138.6,
-          135.8,
-          136.8,
-          136.2,
-          132.2,
-          134.3,
-          135.7,
-          134.2,
-          133.6,
-          134.7,
-          136.4,
-          135.9,
-          141.4,
-          141.4,
-          139.4,
-          141.4,
-          142.6,
-          145.9,
-          150.9,
-          149.7,
-          152.0,
-          153.3,
-          162.0,
-          161.7,
-          159.6,
-          161.5,
-          155.8,
-          164.7,
-          165.4,
-          161.2,
-          165.8,
-          164.4,
-          164.2,
-          157.5,
-          171.1,
-          157.6,
-          149.5,
-          152.8,
-          154.0,
-          151.9,
-          150.5,
-          148.9,
-          145.8,
-          142.9,
-          147.0,
-          137.6,
-          137.9,
-          140.4,
-          168.1,
-          177.0,
-          184.4,
-          186.1,
-          191.4,
-          187.1,
-          178.1,
-          184.2,
-          180.2,
-          179.5
-        ],
-        "sma200": [
-          98.26,
-          98.64,
-          99.01,
-          99.24,
-          99.46,
-          99.66,
-          99.83,
-          100.0,
-          100.2,
-          100.4,
-          100.6,
-          100.8,
-          101.0,
-          101.1,
-          101.2,
-          101.3,
-          101.4,
-          101.5,
-          101.7,
-          101.8,
-          101.9,
-          102.0,
-          102.1,
-          102.2,
-          102.3,
-          102.4,
-          102.5,
-          102.7,
-          102.9,
-          103.1,
-          103.3,
-          103.4,
-          103.6,
-          103.8,
-          104.1,
-          104.4,
-          104.7,
-          105.0,
-          105.2,
-          105.6,
-          105.9,
-          106.1,
-          106.4,
-          106.7,
-          107.0,
-          107.3,
-          107.5,
-          107.8,
-          108.0,
-          108.2,
-          108.4,
-          108.6,
-          108.8,
-          109.2,
-          109.6,
-          110.0,
-          110.5,
-          111.0,
-          111.5,
-          111.9,
-          112.3,
-          112.7,
-          113.2
+          16.08,
+          16.05,
+          16.02
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "EW",
-      "price": 107.05000305175781,
-      "score": 21,
+      "price": 105.41999816894531,
+      "score": 24,
       "strategy": "Flag forming",
       "signal_state": "forming",
       "signal_label": "Forming",
@@ -745,30 +424,30 @@
       ],
       "breakdown": {
         "breakout": 0,
-        "dry": 7,
+        "dry": 10,
         "shallow": 5,
         "pole": 9
       },
       "indexes": [
         "SPX"
       ],
-      "day_move_pct": -0.77,
+      "day_move_pct": -0.84,
       "flag": {
         "pole_top": 108.0,
         "pole_low": 87.9000015258789,
         "pole_pct": 22.9,
-        "length": 5,
+        "length": 7,
         "flag_low": 101.6500015258789,
         "retrace": 31.6,
-        "vol_ratio": 62.5,
-        "trigger": 103.97099914550785,
-        "started": "2026-11-23",
+        "vol_ratio": 60.3,
+        "trigger": 106.84742867606025,
+        "started": "2026-11-25",
         "top_date": "2026-11-16"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 103.97099914550785,
+          "value": 106.84742867606025,
           "tone": "neutral"
         },
         {
@@ -779,7 +458,7 @@
       ],
       "setup": {
         "title": "Flag",
-        "label": "23% pole \u00b7 5-session flag \u00b7 32% pullback on 63% of pole volume",
+        "label": "23% pole \u00b7 7-session flag \u00b7 32% pullback on 60% of pole volume",
         "fields": [
           {
             "label": "Exit",
@@ -787,11 +466,11 @@
           },
           {
             "label": "Trigger",
-            "value": "$103.97"
+            "value": "$106.85"
           },
           {
             "label": "To trigger",
-            "value": "-2.9%",
+            "value": "+1.4%",
             "tone": null
           },
           {
@@ -809,7 +488,7 @@
           },
           {
             "label": "Flag",
-            "value": "5 sessions"
+            "value": "7 sessions"
           },
           {
             "label": "Pullback",
@@ -817,16 +496,16 @@
           },
           {
             "label": "Flag volume",
-            "value": "63% of pole"
+            "value": "60% of pole"
           },
           {
             "label": "Today volume",
-            "value": "0.7x avg",
+            "value": "0.1x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "5.0% to stop"
+            "value": "3.6% to stop"
           },
           {
             "label": "Today",
@@ -835,11 +514,9 @@
           }
         ]
       },
-      "rank": 3,
+      "rank": 2,
       "history": {
         "dates": [
-          "2026-09-10",
-          "2026-09-11",
           "2026-09-14",
           "2026-09-15",
           "2026-09-16",
@@ -900,11 +577,11 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
         ],
         "closes": [
-          86.77,
-          84.37,
           85.52,
           85.74,
           89.28,
@@ -965,11 +642,11 @@
           105.0,
           107.7,
           107.9,
-          107.1
+          107.1,
+          106.3,
+          105.4
         ],
         "sma200": [
-          84.98,
-          84.97,
           84.98,
           84.97,
           84.98,
@@ -1030,14 +707,16 @@
           88.04,
           88.18,
           88.32,
-          88.44
+          88.44,
+          88.56,
+          88.67
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "PRCT",
-      "price": 26.81999969482422,
+      "price": 25.969999313354492,
       "score": 20,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -1073,7 +752,7 @@
       "indexes": [
         "IWM"
       ],
-      "day_move_pct": 0.04,
+      "day_move_pct": 0.43,
       "flag": {
         "pole_top": 26.540000915527344,
         "pole_low": 18.899999618530273,
@@ -1082,14 +761,14 @@
         "flag_low": 23.93000030517578,
         "retrace": 34.2,
         "vol_ratio": 57.7,
-        "trigger": 25.95299854278564,
+        "trigger": 25.952998542785643,
         "started": "2026-11-30",
         "top_date": "2026-11-20"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 25.95299854278564,
+          "value": 25.952998542785643,
           "tone": "neutral"
         },
         {
@@ -1112,7 +791,7 @@
           },
           {
             "label": "To trigger",
-            "value": "-3.2%",
+            "value": "-0.1%",
             "tone": null
           },
           {
@@ -1142,25 +821,23 @@
           },
           {
             "label": "Today volume",
-            "value": "0.6x avg",
+            "value": "0.4x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "10.8% to stop"
+            "value": "7.9% to stop"
           },
           {
             "label": "Today",
-            "value": "+0.0%",
+            "value": "+0.4%",
             "tone": "pos"
           }
         ]
       },
-      "rank": 4,
+      "rank": 3,
       "history": {
         "dates": [
-          "2026-09-10",
-          "2026-09-11",
           "2026-09-14",
           "2026-09-15",
           "2026-09-16",
@@ -1221,11 +898,11 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
         ],
         "closes": [
-          20.07,
-          20.38,
           21.02,
           19.3,
           19.44,
@@ -1286,11 +963,11 @@
           28.92,
           27.64,
           26.81,
-          26.82
+          26.82,
+          25.86,
+          25.97
         ],
         "sma200": [
-          25.9,
-          25.85,
           25.8,
           25.74,
           25.68,
@@ -1351,15 +1028,17 @@
           22.69,
           22.69,
           22.69,
-          22.69
+          22.69,
+          22.68,
+          22.67
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
-      "symbol": "WEN",
-      "price": 9.279999732971191,
-      "score": 15,
+      "symbol": "KNTK",
+      "price": 58.540000915527344,
+      "score": 19,
       "strategy": "Flag forming",
       "signal_state": "forming",
       "signal_label": "Forming",
@@ -1387,41 +1066,41 @@
       ],
       "breakdown": {
         "breakout": 0,
-        "dry": 4,
-        "shallow": 5,
-        "pole": 6
+        "dry": 7,
+        "shallow": 9,
+        "pole": 3
       },
       "indexes": [
         "IWM"
       ],
-      "day_move_pct": -4.23,
+      "day_move_pct": -0.51,
       "flag": {
-        "pole_top": 8.941296027587194,
-        "pole_low": 6.916851588850418,
-        "pole_pct": 29.3,
+        "pole_top": 60.900001525878906,
+        "pole_low": 49.689998626708984,
+        "pole_pct": 22.6,
         "length": 5,
-        "flag_low": 8.286329273714758,
-        "retrace": 32.4,
-        "vol_ratio": 66.1,
-        "trigger": 8.61282010356265,
-        "started": "2026-11-25",
-        "top_date": "2026-11-18"
+        "flag_low": 58.060001373291016,
+        "retrace": 25.3,
+        "vol_ratio": 62.9,
+        "trigger": 59.54000091552733,
+        "started": "2026-12-09",
+        "top_date": "2026-12-02"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 8.61282010356265,
+          "value": 59.54000091552733,
           "tone": "neutral"
         },
         {
           "label": "Flag low",
-          "value": 8.286329273714758,
+          "value": 58.060001373291016,
           "tone": "neg"
         }
       ],
       "setup": {
         "title": "Flag",
-        "label": "29% pole \u00b7 5-session flag \u00b7 32% pullback on 66% of pole volume",
+        "label": "23% pole \u00b7 5-session flag \u00b7 25% pullback on 63% of pole volume",
         "fields": [
           {
             "label": "Exit",
@@ -1429,25 +1108,25 @@
           },
           {
             "label": "Trigger",
-            "value": "$8.61"
+            "value": "$59.54"
           },
           {
             "label": "To trigger",
-            "value": "-7.2%",
+            "value": "+1.7%",
             "tone": null
           },
           {
             "label": "Stop (flag low)",
-            "value": "$8.29",
+            "value": "$58.06",
             "tone": "neg"
           },
           {
             "label": "Pole",
-            "value": "+29% \u00b7 5.8 ATR"
+            "value": "+23% \u00b7 4.9 ATR"
           },
           {
             "label": "Pole top",
-            "value": "$8.94"
+            "value": "$60.90"
           },
           {
             "label": "Flag",
@@ -1455,33 +1134,31 @@
           },
           {
             "label": "Pullback",
-            "value": "32% of pole"
+            "value": "25% of pole"
           },
           {
             "label": "Flag volume",
-            "value": "66% of pole"
+            "value": "63% of pole"
           },
           {
             "label": "Today volume",
-            "value": "0.9x avg",
+            "value": "0.1x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "10.7% to stop"
+            "value": "0.8% to stop"
           },
           {
             "label": "Today",
-            "value": "-4.2%",
+            "value": "-0.5%",
             "tone": "neg"
           }
         ]
       },
-      "rank": 5,
+      "rank": 4,
       "history": {
         "dates": [
-          "2026-09-10",
-          "2026-09-11",
           "2026-09-14",
           "2026-09-15",
           "2026-09-16",
@@ -1542,11 +1219,332 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
         ],
         "closes": [
-          7.383,
-          7.572,
+          53.74,
+          53.89,
+          53.04,
+          52.88,
+          52.71,
+          52.45,
+          51.61,
+          52.14,
+          51.76,
+          50.45,
+          50.45,
+          50.4,
+          49.46,
+          50.25,
+          51.75,
+          52.29,
+          53.15,
+          52.92,
+          53.6,
+          52.67,
+          53.72,
+          54.73,
+          53.78,
+          52.65,
+          54.48,
+          53.84,
+          53.71,
+          54.86,
+          53.83,
+          55.7,
+          55.97,
+          55.75,
+          56.61,
+          58.09,
+          56.6,
+          53.54,
+          54.24,
+          51.17,
+          49.14,
+          48.77,
+          50.33,
+          52.08,
+          53.71,
+          54.48,
+          54.88,
+          54.97,
+          54.23,
+          53.23,
+          53.36,
+          52.25,
+          53.0,
+          53.89,
+          54.7,
+          59.76,
+          56.38,
+          58.65,
+          59.89,
+          58.16,
+          59.09,
+          58.81,
+          59.26,
+          58.84,
+          58.54
+        ],
+        "sma200": [
+          43.91,
+          44.03,
+          44.14,
+          44.24,
+          44.34,
+          44.44,
+          44.53,
+          44.62,
+          44.7,
+          44.78,
+          44.86,
+          44.93,
+          45.0,
+          45.09,
+          45.18,
+          45.28,
+          45.39,
+          45.49,
+          45.6,
+          45.71,
+          45.81,
+          45.92,
+          46.02,
+          46.11,
+          46.22,
+          46.32,
+          46.42,
+          46.52,
+          46.62,
+          46.74,
+          46.85,
+          46.95,
+          47.07,
+          47.18,
+          47.29,
+          47.38,
+          47.47,
+          47.55,
+          47.61,
+          47.67,
+          47.74,
+          47.81,
+          47.9,
+          47.98,
+          48.06,
+          48.15,
+          48.23,
+          48.3,
+          48.38,
+          48.45,
+          48.51,
+          48.58,
+          48.66,
+          48.76,
+          48.84,
+          48.94,
+          49.04,
+          49.12,
+          49.21,
+          49.28,
+          49.36,
+          49.45,
+          49.53
+        ]
+      },
+      "reasoning": "[reasoning unavailable: API error 400]"
+    },
+    {
+      "symbol": "WEN",
+      "price": 9.354999542236328,
+      "score": 15,
+      "strategy": "Flag forming",
+      "signal_state": "forming",
+      "signal_label": "Forming",
+      "dimensions": [
+        {
+          "key": "breakout",
+          "label": "Broke out",
+          "max": 25
+        },
+        {
+          "key": "dry",
+          "label": "Volume dry-up",
+          "max": 30
+        },
+        {
+          "key": "shallow",
+          "label": "Shallow pullback",
+          "max": 25
+        },
+        {
+          "key": "pole",
+          "label": "Pole strength",
+          "max": 20
+        }
+      ],
+      "breakdown": {
+        "breakout": 0,
+        "dry": 4,
+        "shallow": 5,
+        "pole": 6
+      },
+      "indexes": [
+        "IWM"
+      ],
+      "day_move_pct": -0.16,
+      "flag": {
+        "pole_top": 8.941296027587194,
+        "pole_low": 6.916851588850418,
+        "pole_pct": 29.3,
+        "length": 5,
+        "flag_low": 8.286329273714758,
+        "retrace": 32.4,
+        "vol_ratio": 66.1,
+        "trigger": 8.612820103562651,
+        "started": "2026-11-25",
+        "top_date": "2026-11-18"
+      },
+      "chart_levels": [
+        {
+          "label": "Trigger",
+          "value": 8.612820103562651,
+          "tone": "neutral"
+        },
+        {
+          "label": "Flag low",
+          "value": 8.286329273714758,
+          "tone": "neg"
+        }
+      ],
+      "setup": {
+        "title": "Flag",
+        "label": "29% pole \u00b7 5-session flag \u00b7 32% pullback on 66% of pole volume",
+        "fields": [
+          {
+            "label": "Exit",
+            "value": "watch: no trade until breakout"
+          },
+          {
+            "label": "Trigger",
+            "value": "$8.61"
+          },
+          {
+            "label": "To trigger",
+            "value": "-7.9%",
+            "tone": null
+          },
+          {
+            "label": "Stop (flag low)",
+            "value": "$8.29",
+            "tone": "neg"
+          },
+          {
+            "label": "Pole",
+            "value": "+29% \u00b7 5.8 ATR"
+          },
+          {
+            "label": "Pole top",
+            "value": "$8.94"
+          },
+          {
+            "label": "Flag",
+            "value": "5 sessions"
+          },
+          {
+            "label": "Pullback",
+            "value": "32% of pole"
+          },
+          {
+            "label": "Flag volume",
+            "value": "66% of pole"
+          },
+          {
+            "label": "Today volume",
+            "value": "0.1x avg",
+            "tone": null
+          },
+          {
+            "label": "Risk",
+            "value": "11.4% to stop"
+          },
+          {
+            "label": "Today",
+            "value": "-0.2%",
+            "tone": "neg"
+          }
+        ]
+      },
+      "rank": 5,
+      "history": {
+        "dates": [
+          "2026-09-14",
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-21",
+          "2026-09-22",
+          "2026-09-23",
+          "2026-09-24",
+          "2026-09-25",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "2026-10-26",
+          "2026-10-27",
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
+        ],
+        "closes": [
           7.572,
           7.403,
           6.976,
@@ -1607,11 +1605,11 @@
           9.54,
           9.71,
           9.69,
-          9.28
+          9.28,
+          9.37,
+          9.355
         ],
         "sma200": [
-          7.418,
-          7.418,
           7.419,
           7.416,
           7.411,
@@ -1672,14 +1670,16 @@
           7.277,
           7.286,
           7.296,
-          7.306
+          7.306,
+          7.316,
+          7.327
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "MIAX",
-      "price": 38.66999816894531,
+      "price": 37.654998779296875,
       "score": 8,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -1715,7 +1715,7 @@
       "indexes": [
         "IWM"
       ],
-      "day_move_pct": -0.13,
+      "day_move_pct": -2.93,
       "flag": {
         "pole_top": 38.349998474121094,
         "pole_low": 31.174999237060547,
@@ -1724,14 +1724,14 @@
         "flag_low": 35.90299987792969,
         "retrace": 34.1,
         "vol_ratio": 69.3,
-        "trigger": 37.90499877929689,
+        "trigger": 37.90499877929688,
         "started": "2026-11-25",
         "top_date": "2026-11-17"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 37.90499877929689,
+          "value": 37.90499877929688,
           "tone": "neutral"
         },
         {
@@ -1754,7 +1754,7 @@
           },
           {
             "label": "To trigger",
-            "value": "-2.0%",
+            "value": "+0.7%",
             "tone": null
           },
           {
@@ -1784,16 +1784,16 @@
           },
           {
             "label": "Today volume",
-            "value": "1.0x avg",
+            "value": "0.1x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "7.2% to stop"
+            "value": "4.7% to stop"
           },
           {
             "label": "Today",
-            "value": "-0.1%",
+            "value": "-2.9%",
             "tone": "neg"
           }
         ]
@@ -1801,8 +1801,6 @@
       "rank": 6,
       "history": {
         "dates": [
-          "2026-09-10",
-          "2026-09-11",
           "2026-09-14",
           "2026-09-15",
           "2026-09-16",
@@ -1863,11 +1861,11 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
         ],
         "closes": [
-          42.54,
-          41.47,
           41.77,
           39.51,
           38.04,
@@ -1928,11 +1926,11 @@
           38.05,
           38.42,
           38.72,
-          38.67
+          38.67,
+          38.79,
+          37.65
         ],
         "sma200": [
-          43.26,
-          43.25,
           43.23,
           43.21,
           43.17,
@@ -1993,7 +1991,9 @@
           40.77,
           40.76,
           40.75,
-          40.75
+          40.75,
+          40.75,
+          40.73
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
