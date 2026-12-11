@@ -6,7 +6,7 @@
     "description": "Holds TQQQ only while QQQ is above its 200-day average; sizes up when the short-term trend confirms. Signals on QQQ, execution on TQQQ.",
     "accent": "#6f8fae"
   },
-  "scan_date": "2026-12-10T17:00:22.137298",
+  "scan_date": "2026-12-11T18:25:08.048229",
   "context": [
     {
       "label": "State",
@@ -38,7 +38,7 @@
     },
     {
       "label": "RSI alert (>80)",
-      "value": "quiet \u00b7 42"
+      "value": "quiet \u00b7 44"
     }
   ],
   "groups": {
@@ -52,7 +52,7 @@
     {
       "rank": 1,
       "symbol": "TQQQ",
-      "price": 45.98,
+      "price": 46.52,
       "score": 0,
       "strategy": "Trend gate \u00b7 OUT",
       "dimensions": [
@@ -75,7 +75,7 @@
         "fast": 0
       },
       "setup": {
-        "label": "OUT since 2026-11-13 \u00b7 QQQ 639.97 \u00b7 book 1/6 (reference, not used for state)",
+        "label": "OUT since 2026-11-13 \u00b7 QQQ 643.40 \u00b7 book 1/6 (reference, not used for state)",
         "fields": [
           {
             "label": "State",
@@ -84,7 +84,7 @@
           },
           {
             "label": "Gate 200d",
-            "value": "-6.6%",
+            "value": "-6.1%",
             "tone": "neg"
           },
           {
@@ -99,7 +99,7 @@
           },
           {
             "label": "> 225d",
-            "value": "\u2717 -5.5%",
+            "value": "\u2717 -5.0%",
             "tone": "neg"
           },
           {
@@ -114,7 +114,7 @@
           },
           {
             "label": "RSI > 50",
-            "value": "\u2717 42",
+            "value": "\u2717 44",
             "tone": "neg"
           },
           {
@@ -129,7 +129,7 @@
           },
           {
             "label": "RSI > 80 alert",
-            "value": "quiet \u00b7 42",
+            "value": "quiet \u00b7 44",
             "tone": null
           }
         ]
@@ -138,7 +138,7 @@
         {
           "key": "rsi_overbought",
           "label": "RSI > 80",
-          "value": 41.9,
+          "value": 44.0,
           "active": false
         }
       ],
@@ -150,7 +150,7 @@
             "key": "sma225",
             "label": "> 225d",
             "met": false,
-            "detail": "-5.5%"
+            "detail": "-5.0%"
           },
           {
             "key": "stack",
@@ -168,7 +168,7 @@
             "key": "rsi",
             "label": "RSI > 50",
             "met": false,
-            "detail": "42"
+            "detail": "44"
           },
           {
             "key": "macd",
@@ -187,7 +187,6 @@
       "reasoning": "[reasoning unavailable: API error 400]",
       "history": {
         "dates": [
-          "2026-09-14",
           "2026-09-15",
           "2026-09-16",
           "2026-09-17",
@@ -249,10 +248,10 @@
           "2026-12-07",
           "2026-12-08",
           "2026-12-09",
-          "2026-12-10"
+          "2026-12-10",
+          "2026-12-11"
         ],
         "closes": [
-          69.14,
           67.77,
           67.8,
           71.24,
@@ -314,10 +313,10 @@
           47.02,
           48.19,
           49.12,
-          45.98
+          44.38,
+          46.52
         ],
         "sma200": [
-          61.79,
           61.87,
           61.94,
           62.03,
@@ -379,7 +378,8 @@
           65.47,
           65.47,
           65.47,
-          65.44
+          65.43,
+          65.42
         ]
       }
     }
