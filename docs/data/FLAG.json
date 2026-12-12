@@ -6,7 +6,7 @@
     "description": "Well-formed bull flags: forming flags with trigger and stop, and breakouts on volume with a trade.",
     "accent": "#a87f9a"
   },
-  "scan_date": "2026-12-11T17:48:34.723151",
+  "scan_date": "2026-12-12T16:41:02.311413",
   "dimensions": [
     {
       "key": "breakout",
@@ -75,7 +75,7 @@
   "opportunities": [
     {
       "symbol": "EW",
-      "price": 106.33999633789062,
+      "price": 105.83000183105469,
       "score": 25,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -111,7 +111,7 @@
       "indexes": [
         "SPX"
       ],
-      "day_move_pct": 1.22,
+      "day_move_pct": 0.73,
       "flag": {
         "pole_top": 108.0,
         "pole_low": 87.9000015258789,
@@ -120,14 +120,14 @@
         "flag_low": 101.6500015258789,
         "retrace": 31.6,
         "vol_ratio": 59.0,
-        "trigger": 107.35999870300287,
+        "trigger": 107.3599987030029,
         "started": "2026-11-27",
         "top_date": "2026-11-16"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 107.35999870300287,
+          "value": 107.3599987030029,
           "tone": "neutral"
         },
         {
@@ -150,7 +150,7 @@
           },
           {
             "label": "To trigger",
-            "value": "+1.0%",
+            "value": "+1.4%",
             "tone": null
           },
           {
@@ -180,16 +180,16 @@
           },
           {
             "label": "Today volume",
-            "value": "0.2x avg",
+            "value": "1.0x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "4.4% to stop"
+            "value": "3.9% to stop"
           },
           {
             "label": "Today",
-            "value": "+1.2%",
+            "value": "+0.7%",
             "tone": "pos"
           }
         ]
@@ -324,7 +324,7 @@
           107.1,
           106.3,
           105.1,
-          106.3
+          105.8
         ],
         "sma200": [
           84.97,
@@ -396,7 +396,7 @@
     },
     {
       "symbol": "PRCT",
-      "price": 27.2549991607666,
+      "price": 27.809999465942383,
       "score": 20,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -432,7 +432,7 @@
       "indexes": [
         "IWM"
       ],
-      "day_move_pct": 7.22,
+      "day_move_pct": 9.4,
       "flag": {
         "pole_top": 26.540000915527344,
         "pole_low": 18.899999618530273,
@@ -441,14 +441,14 @@
         "flag_low": 23.93000030517578,
         "retrace": 34.2,
         "vol_ratio": 57.7,
-        "trigger": 25.952998542785632,
+        "trigger": 25.95299854278567,
         "started": "2026-11-30",
         "top_date": "2026-11-20"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 25.952998542785632,
+          "value": 25.95299854278567,
           "tone": "neutral"
         },
         {
@@ -471,7 +471,7 @@
           },
           {
             "label": "To trigger",
-            "value": "-4.8%",
+            "value": "-6.7%",
             "tone": null
           },
           {
@@ -501,16 +501,16 @@
           },
           {
             "label": "Today volume",
-            "value": "0.4x avg",
+            "value": "1.1x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "12.2% to stop"
+            "value": "14.0% to stop"
           },
           {
             "label": "Today",
-            "value": "+7.2%",
+            "value": "+9.4%",
             "tone": "pos"
           }
         ]
@@ -645,7 +645,7 @@
           26.82,
           25.86,
           25.42,
-          27.25
+          27.81
         ],
         "sma200": [
           25.74,
@@ -717,7 +717,7 @@
     },
     {
       "symbol": "AMGN",
-      "price": 475.04998779296875,
+      "price": 472.32000732421875,
       "score": 7,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -754,7 +754,7 @@
         "SPX",
         "QQQ"
       ],
-      "day_move_pct": 0.72,
+      "day_move_pct": 0.14,
       "flag": {
         "pole_top": 488.5299987792969,
         "pole_low": 432.75051228318245,
@@ -793,7 +793,7 @@
           },
           {
             "label": "To trigger",
-            "value": "+1.8%",
+            "value": "+2.3%",
             "tone": null
           },
           {
@@ -823,16 +823,16 @@
           },
           {
             "label": "Today volume",
-            "value": "0.2x avg",
+            "value": "0.7x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "1.1% to stop"
+            "value": "0.5% to stop"
           },
           {
             "label": "Today",
-            "value": "+0.7%",
+            "value": "+0.1%",
             "tone": "pos"
           }
         ]
@@ -967,7 +967,7 @@
           481.1,
           481.9,
           471.7,
-          475.0
+          472.3
         ],
         "sma200": [
           353.7,
