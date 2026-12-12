@@ -6,7 +6,7 @@
     "description": "20/50 and 50/200 moving-average crosses, recent and approaching. A list of charts to check, not a forecast.",
     "accent": "#7fa88a"
   },
-  "scan_date": "2026-12-11T18:38:11.617383",
+  "scan_date": "2026-12-12T17:17:04.899925",
   "dimensions": [
     {
       "key": "freshness",
@@ -49,7 +49,7 @@
     },
     {
       "label": "Skipped",
-      "value": "57 illiquid, 43 price gaps"
+      "value": "56 illiquid, 43 price gaps"
     },
     {
       "label": "Lookback",
@@ -57,11 +57,11 @@
     },
     {
       "label": "Crosses found",
-      "value": "20/50 Breakdown 191, Nearing 20/50 Breakdown 152, Nearing Death Cross 42, Death Cross 46, Nearing 20/50 Cross 41, Golden Cross 54, Nearing Golden Cross 38, 20/50 Cross 52"
+      "value": "20/50 Breakdown 193, Nearing 20/50 Breakdown 157, Nearing Death Cross 41, Death Cross 46, Nearing 20/50 Cross 40, Golden Cross 54, Nearing Golden Cross 37, 20/50 Cross 52"
     },
     {
       "label": "Published",
-      "value": "24"
+      "value": "23"
     },
     {
       "label": "Model",
@@ -71,7 +71,7 @@
   "opportunities": [
     {
       "symbol": "MET",
-      "price": 89.72000122070312,
+      "price": 88.72000122070312,
       "score": 76,
       "strategy": "20/50 Breakdown",
       "cross_type": "20_50",
@@ -114,12 +114,12 @@
       "bars_ago": 0,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": -0.4,
-      "adr_pct": 2.76,
-      "fast_ma": 98.9,
-      "slow_ma": 99.3,
+      "separation_pct": -0.43,
+      "adr_pct": 2.84,
+      "fast_ma": 98.85,
+      "slow_ma": 99.28,
       "stacked": false,
-      "above_slow_ma_pct": -9.6,
+      "above_slow_ma_pct": -10.6,
       "setup": {
         "title": "Cross detail",
         "label": "20/50 Breakdown \u00b7 1 flips/6m \u00b7 ADR 2.8% \u00b7 2026-12-11, 0d ago",
@@ -139,19 +139,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$98.90"
+            "value": "$98.85"
           },
           {
             "label": "Slow MA",
-            "value": "$99.30"
+            "value": "$99.28"
           },
           {
             "label": "Separation",
-            "value": "-0.40%"
+            "value": "-0.43%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-9.6%",
+            "value": "-10.6%",
             "tone": null
           },
           {
@@ -300,7 +300,7 @@
           99.56,
           99.05,
           91.56,
-          89.72
+          88.72
         ],
         "sma200": [
           81.26,
@@ -365,14 +365,14 @@
           87.81,
           87.93,
           88.02,
-          88.1
+          88.09
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "MRVL",
-      "price": 149.0,
+      "price": 148.86000061035156,
       "score": 76,
       "strategy": "Death Cross",
       "cross_type": "50_200",
@@ -417,11 +417,11 @@
       "days_to_cross": null,
       "flips_6m": 1,
       "separation_pct": -1.01,
-      "adr_pct": 6.82,
-      "fast_ma": 191.29,
+      "adr_pct": 6.83,
+      "fast_ma": 191.28,
       "slow_ma": 193.23,
       "stacked": false,
-      "above_slow_ma_pct": -22.9,
+      "above_slow_ma_pct": -23.0,
       "setup": {
         "title": "Cross detail",
         "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 6.8% \u00b7 2026-12-11, 0d ago",
@@ -441,7 +441,7 @@
           },
           {
             "label": "Fast MA",
-            "value": "$191.29"
+            "value": "$191.28"
           },
           {
             "label": "Slow MA",
@@ -453,7 +453,7 @@
           },
           {
             "label": "Price vs slow MA",
-            "value": "-22.9%",
+            "value": "-23.0%",
             "tone": null
           },
           {
@@ -602,7 +602,7 @@
           146.8,
           153.9,
           145.2,
-          149.0
+          148.9
         ],
         "sma200": [
           156.1,
@@ -674,7 +674,7 @@
     },
     {
       "symbol": "RHLD",
-      "price": 170.2899932861328,
+      "price": 169.5800018310547,
       "score": 76,
       "strategy": "Golden Cross",
       "cross_type": "50_200",
@@ -717,15 +717,15 @@
       "bars_ago": 0,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": 0.84,
-      "adr_pct": 5.09,
-      "fast_ma": 136.13,
+      "separation_pct": 0.83,
+      "adr_pct": 5.14,
+      "fast_ma": 136.11,
       "slow_ma": 134.99,
       "stacked": false,
-      "above_slow_ma_pct": 26.1,
-      "entry": 170.2899932861328,
-      "stop_loss": 152.9669921875,
-      "take_profit": 204.93599548339841,
+      "above_slow_ma_pct": 25.6,
+      "entry": 169.5800018310547,
+      "stop_loss": 152.1625,
+      "take_profit": 204.41500549316407,
       "risk_reward_ratio": 2.0,
       "stop_basis": "volatility",
       "setup": {
@@ -747,7 +747,7 @@
           },
           {
             "label": "Fast MA",
-            "value": "$136.13"
+            "value": "$136.11"
           },
           {
             "label": "Slow MA",
@@ -755,11 +755,11 @@
           },
           {
             "label": "Separation",
-            "value": "+0.84%"
+            "value": "+0.83%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+26.1%",
+            "value": "+25.6%",
             "tone": "neg"
           },
           {
@@ -908,7 +908,7 @@
           163.6,
           163.3,
           167.4,
-          170.3
+          169.6
         ],
         "sma200": [
           155.5,
@@ -980,7 +980,7 @@
     },
     {
       "symbol": "AKAM",
-      "price": 109.94000244140625,
+      "price": 109.33000183105469,
       "score": 75,
       "strategy": "20/50 Cross",
       "cross_type": "20_50",
@@ -1023,20 +1023,20 @@
       "bars_ago": 1,
       "days_to_cross": null,
       "flips_6m": 2,
-      "separation_pct": 1.78,
-      "adr_pct": 4.34,
-      "fast_ma": 96.44,
-      "slow_ma": 94.75,
+      "separation_pct": 1.76,
+      "adr_pct": 4.36,
+      "fast_ma": 96.41,
+      "slow_ma": 94.74,
       "stacked": false,
-      "above_slow_ma_pct": 16.0,
-      "entry": 109.94000244140625,
-      "stop_loss": 100.40700225830078,
-      "take_profit": 129.0060028076172,
+      "above_slow_ma_pct": 15.4,
+      "entry": 109.33000183105469,
+      "stop_loss": 99.79600143432617,
+      "take_profit": 128.39800262451172,
       "risk_reward_ratio": 2.0,
       "stop_basis": "volatility",
       "setup": {
         "title": "Cross detail",
-        "label": "20/50 Cross \u00b7 2 flips/6m \u00b7 ADR 4.3% \u00b7 2026-12-10, 1d ago",
+        "label": "20/50 Cross \u00b7 2 flips/6m \u00b7 ADR 4.4% \u00b7 2026-12-10, 1d ago",
         "fields": [
           {
             "label": "Cross date",
@@ -1053,19 +1053,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$96.44"
+            "value": "$96.41"
           },
           {
             "label": "Slow MA",
-            "value": "$94.75"
+            "value": "$94.74"
           },
           {
             "label": "Separation",
-            "value": "+1.78%"
+            "value": "+1.76%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+16.0%",
+            "value": "+15.4%",
             "tone": null
           },
           {
@@ -1075,7 +1075,7 @@
           },
           {
             "label": "ADR",
-            "value": "4.3%"
+            "value": "4.4%"
           },
           {
             "label": "Both pairs",
@@ -1214,7 +1214,7 @@
           113.6,
           113.8,
           107.9,
-          109.9
+          109.3
         ],
         "sma200": [
           110.1,
@@ -1279,14 +1279,14 @@
           111.6,
           111.7,
           111.7,
-          111.8
+          111.7
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "PANW",
-      "price": 448.67999267578125,
+      "price": 439.82000732421875,
       "score": 75,
       "strategy": "20/50 Cross",
       "cross_type": "20_50",
@@ -1330,15 +1330,15 @@
       "bars_ago": 2,
       "days_to_cross": null,
       "flips_6m": 2,
-      "separation_pct": 3.73,
-      "adr_pct": 4.85,
-      "fast_ma": 391.32,
-      "slow_ma": 377.27,
+      "separation_pct": 3.66,
+      "adr_pct": 4.95,
+      "fast_ma": 390.88,
+      "slow_ma": 377.09,
       "stacked": false,
-      "above_slow_ma_pct": 18.9,
-      "entry": 448.67999267578125,
-      "stop_loss": 405.15599365234374,
-      "take_profit": 535.7279907226563,
+      "above_slow_ma_pct": 16.6,
+      "entry": 439.82000732421875,
+      "stop_loss": 396.29600830078124,
+      "take_profit": 526.8680053710938,
       "risk_reward_ratio": 2.0,
       "stop_basis": "volatility",
       "setup": {
@@ -1360,19 +1360,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$391.32"
+            "value": "$390.88"
           },
           {
             "label": "Slow MA",
-            "value": "$377.27"
+            "value": "$377.09"
           },
           {
             "label": "Separation",
-            "value": "+3.73%"
+            "value": "+3.66%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+18.9%",
+            "value": "+16.6%",
             "tone": null
           },
           {
@@ -1521,7 +1521,7 @@
           471.1,
           455.9,
           439.1,
-          448.7
+          439.8
         ],
         "sma200": [
           237.8,
@@ -1593,7 +1593,7 @@
     },
     {
       "symbol": "DAVE",
-      "price": 241.02000427246094,
+      "price": 238.33999633789062,
       "score": 75,
       "strategy": "Death Cross",
       "cross_type": "50_200",
@@ -1636,15 +1636,15 @@
       "bars_ago": 0,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": -0.09,
-      "adr_pct": 6.61,
-      "fast_ma": 298.82,
-      "slow_ma": 299.08,
+      "separation_pct": -0.1,
+      "adr_pct": 6.69,
+      "fast_ma": 298.76,
+      "slow_ma": 299.07,
       "stacked": false,
-      "above_slow_ma_pct": -19.4,
+      "above_slow_ma_pct": -20.3,
       "setup": {
         "title": "Cross detail",
-        "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 6.6% \u00b7 2026-12-11, 0d ago",
+        "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 6.7% \u00b7 2026-12-11, 0d ago",
         "fields": [
           {
             "label": "Cross date",
@@ -1661,19 +1661,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$298.82"
+            "value": "$298.76"
           },
           {
             "label": "Slow MA",
-            "value": "$299.08"
+            "value": "$299.07"
           },
           {
             "label": "Separation",
-            "value": "-0.09%"
+            "value": "-0.10%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-19.4%",
+            "value": "-20.3%",
             "tone": null
           },
           {
@@ -1683,7 +1683,7 @@
           },
           {
             "label": "ADR",
-            "value": "6.6%"
+            "value": "6.7%"
           },
           {
             "label": "Both pairs",
@@ -1822,7 +1822,7 @@
           241.2,
           241.1,
           232.9,
-          241.0
+          238.3
         ],
         "sma200": [
           265.0,
@@ -1894,7 +1894,7 @@
     },
     {
       "symbol": "WDFC",
-      "price": 225.57000732421875,
+      "price": 226.8000030517578,
       "score": 75,
       "strategy": "Golden Cross",
       "cross_type": "50_200",
@@ -1937,15 +1937,15 @@
       "bars_ago": 0,
       "days_to_cross": null,
       "flips_6m": 2,
-      "separation_pct": 0.13,
-      "adr_pct": 2.42,
-      "fast_ma": 217.35,
-      "slow_ma": 217.06,
+      "separation_pct": 0.14,
+      "adr_pct": 2.41,
+      "fast_ma": 217.38,
+      "slow_ma": 217.07,
       "stacked": false,
-      "above_slow_ma_pct": 3.9,
-      "entry": 225.57000732421875,
-      "stop_loss": 214.65350646972655,
-      "take_profit": 247.40300903320315,
+      "above_slow_ma_pct": 4.5,
+      "entry": 226.8000030517578,
+      "stop_loss": 215.88300323486328,
+      "take_profit": 248.63400268554688,
       "risk_reward_ratio": 2.0,
       "stop_basis": "volatility",
       "setup": {
@@ -1967,19 +1967,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$217.35"
+            "value": "$217.38"
           },
           {
             "label": "Slow MA",
-            "value": "$217.06"
+            "value": "$217.07"
           },
           {
             "label": "Separation",
-            "value": "+0.13%"
+            "value": "+0.14%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+3.9%",
+            "value": "+4.5%",
             "tone": null
           },
           {
@@ -2128,7 +2128,7 @@
           229.7,
           229.1,
           226.4,
-          225.6
+          226.8
         ],
         "sma200": [
           216.2,
@@ -2200,7 +2200,7 @@
     },
     {
       "symbol": "HD",
-      "price": 348.79998779296875,
+      "price": 346.0199890136719,
       "score": 74,
       "strategy": "Golden Cross",
       "cross_type": "50_200",
@@ -2243,15 +2243,15 @@
       "bars_ago": 2,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": 1.24,
-      "adr_pct": 2.23,
-      "fast_ma": 329.04,
-      "slow_ma": 325.01,
+      "separation_pct": 1.23,
+      "adr_pct": 2.25,
+      "fast_ma": 328.98,
+      "slow_ma": 324.99,
       "stacked": false,
-      "above_slow_ma_pct": 7.3,
-      "entry": 348.79998779296875,
-      "stop_loss": 333.25430390608386,
-      "take_profit": 379.8913555667385,
+      "above_slow_ma_pct": 6.5,
+      "entry": 346.0199890136719,
+      "stop_loss": 330.46680390608384,
+      "take_profit": 377.12635922884795,
       "risk_reward_ratio": 2.0,
       "stop_basis": "volatility",
       "setup": {
@@ -2273,19 +2273,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$329.04"
+            "value": "$328.98"
           },
           {
             "label": "Slow MA",
-            "value": "$325.01"
+            "value": "$324.99"
           },
           {
             "label": "Separation",
-            "value": "+1.24%"
+            "value": "+1.23%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+7.3%",
+            "value": "+6.5%",
             "tone": null
           },
           {
@@ -2434,7 +2434,7 @@
           348.4,
           350.6,
           345.1,
-          348.8
+          346.0
         ],
         "sma200": [
           335.8,
@@ -2506,7 +2506,7 @@
     },
     {
       "symbol": "PRG",
-      "price": 44.75,
+      "price": 44.7599983215332,
       "score": 74,
       "strategy": "Golden Cross",
       "cross_type": "50_200",
@@ -2555,9 +2555,9 @@
       "slow_ma": 36.38,
       "stacked": false,
       "above_slow_ma_pct": 23.0,
-      "entry": 44.75,
-      "stop_loss": 41.6213983105183,
-      "take_profit": 51.007203378963396,
+      "entry": 44.7599983215332,
+      "stop_loss": 41.63089690670971,
+      "take_profit": 51.01820115118019,
       "risk_reward_ratio": 2.0,
       "stop_basis": "volatility",
       "setup": {
@@ -2740,7 +2740,7 @@
           44.67,
           44.42,
           43.48,
-          44.75
+          44.76
         ],
         "sma200": [
           35.05,
@@ -2812,7 +2812,7 @@
     },
     {
       "symbol": "QCOM",
-      "price": 156.82989501953125,
+      "price": 155.64999389648438,
       "score": 73,
       "strategy": "Death Cross",
       "cross_type": "50_200",
@@ -2856,12 +2856,12 @@
       "bars_ago": 1,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": -0.45,
-      "adr_pct": 4.9,
-      "fast_ma": 169.63,
-      "slow_ma": 170.4,
+      "separation_pct": -0.46,
+      "adr_pct": 4.94,
+      "fast_ma": 169.6,
+      "slow_ma": 170.39,
       "stacked": false,
-      "above_slow_ma_pct": -8.0,
+      "above_slow_ma_pct": -8.7,
       "setup": {
         "title": "Cross detail",
         "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 4.9% \u00b7 2026-12-10, 1d ago",
@@ -2881,19 +2881,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$169.63"
+            "value": "$169.60"
           },
           {
             "label": "Slow MA",
-            "value": "$170.40"
+            "value": "$170.39"
           },
           {
             "label": "Separation",
-            "value": "-0.45%"
+            "value": "-0.46%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-8.0%",
+            "value": "-8.7%",
             "tone": null
           },
           {
@@ -3042,7 +3042,7 @@
           156.7,
           161.0,
           152.0,
-          156.8
+          155.6
         ],
         "sma200": [
           165.8,
@@ -3113,8 +3113,8 @@
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
-      "symbol": "URGN",
-      "price": 28.0049991607666,
+      "symbol": "AGM",
+      "price": 162.16000366210938,
       "score": 73,
       "strategy": "Death Cross",
       "cross_type": "50_200",
@@ -3145,35 +3145,35 @@
         }
       ],
       "breakdown": {
-        "freshness": 27,
+        "freshness": 30,
         "decisiveness": 1,
         "cleanliness": 25,
-        "confirmation": 20
+        "confirmation": 17
       },
       "indexes": [
         "IWM"
       ],
-      "cross_date": "2026-12-10",
-      "bars_ago": 1,
+      "cross_date": "2026-12-11",
+      "bars_ago": 0,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": -1.26,
-      "adr_pct": 8.74,
-      "fast_ma": 32.1,
-      "slow_ma": 32.51,
-      "stacked": true,
-      "above_slow_ma_pct": -13.8,
+      "separation_pct": -0.22,
+      "adr_pct": 2.93,
+      "fast_ma": 187.54,
+      "slow_ma": 187.96,
+      "stacked": false,
+      "above_slow_ma_pct": -13.7,
       "setup": {
         "title": "Cross detail",
-        "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 8.7% \u00b7 2026-12-10, 1d ago",
+        "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 2.9% \u00b7 2026-12-11, 0d ago",
         "fields": [
           {
             "label": "Cross date",
-            "value": "2026-12-10"
+            "value": "2026-12-11"
           },
           {
             "label": "Sessions ago",
-            "value": "1"
+            "value": "0"
           },
           {
             "label": "Direction",
@@ -3182,19 +3182,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$32.10"
+            "value": "$187.54"
           },
           {
             "label": "Slow MA",
-            "value": "$32.51"
+            "value": "$187.96"
           },
           {
             "label": "Separation",
-            "value": "-1.26%"
+            "value": "-0.22%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-13.8%",
+            "value": "-13.7%",
             "tone": null
           },
           {
@@ -3204,12 +3204,12 @@
           },
           {
             "label": "ADR",
-            "value": "8.7%"
+            "value": "2.9%"
           },
           {
             "label": "Both pairs",
-            "value": "yes",
-            "tone": "pos"
+            "value": "no",
+            "tone": null
           }
         ]
       },
@@ -3281,144 +3281,144 @@
           "2026-12-11"
         ],
         "closes": [
-          41.74,
-          43.49,
-          43.95,
-          43.25,
-          43.2,
-          42.76,
-          41.63,
-          41.23,
-          41.35,
-          40.9,
-          40.45,
-          40.63,
-          40.55,
-          41.4,
-          42.78,
-          41.43,
-          40.7,
-          36.98,
-          36.83,
-          38.28,
-          38.26,
-          36.58,
-          36.61,
-          34.56,
-          34.15,
-          35.01,
-          35.48,
-          35.15,
-          34.49,
-          34.04,
-          33.91,
-          33.75,
-          33.48,
-          32.72,
-          34.36,
-          34.4,
-          28.74,
-          25.73,
-          24.75,
-          26.31,
-          25.32,
-          26.1,
-          26.39,
-          26.18,
-          28.1,
-          29.87,
-          29.79,
-          31.73,
-          27.65,
-          27.84,
-          29.1,
-          28.91,
-          29.54,
-          29.85,
-          30.21,
-          33.85,
-          29.91,
-          29.62,
-          29.63,
-          28.64,
-          29.0,
-          28.67,
-          28.0
+          224.5,
+          220.6,
+          223.3,
+          220.9,
+          219.0,
+          218.8,
+          217.2,
+          218.8,
+          214.0,
+          215.7,
+          212.2,
+          206.9,
+          209.2,
+          214.8,
+          214.5,
+          213.9,
+          208.6,
+          207.4,
+          203.9,
+          203.2,
+          204.2,
+          203.8,
+          206.2,
+          204.0,
+          199.3,
+          200.8,
+          199.5,
+          201.4,
+          199.6,
+          200.6,
+          204.0,
+          204.1,
+          203.9,
+          202.2,
+          206.6,
+          202.2,
+          205.6,
+          198.0,
+          180.2,
+          181.6,
+          173.6,
+          174.1,
+          175.2,
+          177.5,
+          171.6,
+          168.5,
+          167.0,
+          164.1,
+          162.1,
+          168.5,
+          170.6,
+          172.6,
+          173.4,
+          171.5,
+          172.4,
+          172.6,
+          171.6,
+          171.2,
+          167.0,
+          167.5,
+          165.4,
+          162.4,
+          162.2
         ],
         "sma200": [
-          28.79,
-          28.86,
-          28.93,
-          29.01,
-          29.1,
-          29.2,
-          29.28,
-          29.37,
-          29.46,
-          29.56,
-          29.65,
-          29.74,
-          29.83,
-          29.92,
-          30.02,
-          30.12,
-          30.21,
-          30.28,
-          30.35,
-          30.42,
-          30.49,
-          30.56,
-          30.63,
-          30.69,
-          30.74,
-          30.8,
-          30.87,
-          30.93,
-          30.99,
-          31.04,
-          31.11,
-          31.17,
-          31.24,
-          31.31,
-          31.38,
-          31.46,
-          31.51,
-          31.54,
-          31.56,
-          31.59,
-          31.61,
-          31.64,
-          31.66,
-          31.69,
-          31.73,
-          31.78,
-          31.83,
-          31.89,
-          31.92,
-          31.95,
-          31.99,
-          32.03,
-          32.07,
-          32.12,
-          32.17,
-          32.23,
-          32.27,
-          32.31,
-          32.35,
-          32.39,
-          32.43,
-          32.47,
-          32.51
+          180.4,
+          180.7,
+          181.0,
+          181.2,
+          181.5,
+          181.7,
+          182.0,
+          182.2,
+          182.4,
+          182.7,
+          182.8,
+          183.0,
+          183.1,
+          183.3,
+          183.5,
+          183.8,
+          183.9,
+          184.1,
+          184.3,
+          184.4,
+          184.6,
+          184.7,
+          184.9,
+          185.0,
+          185.2,
+          185.3,
+          185.5,
+          185.6,
+          185.8,
+          185.9,
+          186.1,
+          186.2,
+          186.5,
+          186.7,
+          186.9,
+          187.0,
+          187.2,
+          187.4,
+          187.4,
+          187.5,
+          187.5,
+          187.5,
+          187.6,
+          187.7,
+          187.7,
+          187.7,
+          187.7,
+          187.7,
+          187.7,
+          187.7,
+          187.7,
+          187.6,
+          187.6,
+          187.6,
+          187.6,
+          187.6,
+          187.7,
+          187.7,
+          187.8,
+          187.8,
+          187.9,
+          187.9,
+          188.0
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
-      "symbol": "ASH",
-      "price": 71.83999633789062,
-      "score": 72,
-      "strategy": "20/50 Breakdown",
-      "cross_type": "20_50",
+      "symbol": "HP",
+      "price": 31.610000610351562,
+      "score": 73,
+      "strategy": "Death Cross",
+      "cross_type": "50_200",
       "signal_state": "crossed",
       "bias": "bearish",
       "signal_label": "Bearish",
@@ -3446,35 +3446,35 @@
         }
       ],
       "breakdown": {
-        "freshness": 30,
+        "freshness": 27,
         "decisiveness": 1,
-        "cleanliness": 21,
+        "cleanliness": 25,
         "confirmation": 20
       },
       "indexes": [
         "IWM"
       ],
-      "cross_date": "2026-12-11",
-      "bars_ago": 0,
+      "cross_date": "2026-12-10",
+      "bars_ago": 1,
       "days_to_cross": null,
-      "flips_6m": 3,
-      "separation_pct": -0.3,
-      "adr_pct": 2.2,
-      "fast_ma": 72.22,
-      "slow_ma": 72.43,
+      "flips_6m": 1,
+      "separation_pct": -0.36,
+      "adr_pct": 4.4,
+      "fast_ma": 37.0,
+      "slow_ma": 37.13,
       "stacked": false,
-      "above_slow_ma_pct": -0.8,
+      "above_slow_ma_pct": -14.9,
       "setup": {
         "title": "Cross detail",
-        "label": "20/50 Breakdown \u00b7 3 flips/6m \u00b7 ADR 2.2% \u00b7 2026-12-11, 0d ago",
+        "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 4.4% \u00b7 2026-12-10, 1d ago",
         "fields": [
           {
             "label": "Cross date",
-            "value": "2026-12-11"
+            "value": "2026-12-10"
           },
           {
             "label": "Sessions ago",
-            "value": "0"
+            "value": "1"
           },
           {
             "label": "Direction",
@@ -3483,29 +3483,29 @@
           },
           {
             "label": "Fast MA",
-            "value": "$72.22"
+            "value": "$37.00"
           },
           {
             "label": "Slow MA",
-            "value": "$72.43"
+            "value": "$37.13"
           },
           {
             "label": "Separation",
-            "value": "-0.30%"
+            "value": "-0.36%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-0.8%",
+            "value": "-14.9%",
             "tone": null
           },
           {
             "label": "Flips (6m)",
-            "value": "3",
-            "tone": null
+            "value": "1",
+            "tone": "pos"
           },
           {
             "label": "ADR",
-            "value": "2.2%"
+            "value": "4.4%"
           },
           {
             "label": "Both pairs",
@@ -3582,141 +3582,141 @@
           "2026-12-11"
         ],
         "closes": [
-          69.86,
-          70.06,
-          69.36,
-          68.65,
-          68.65,
-          69.25,
-          68.6,
-          68.69,
-          68.65,
-          67.67,
-          68.04,
-          67.52,
-          68.21,
-          69.11,
-          68.37,
-          70.55,
-          70.25,
-          70.27,
-          70.15,
-          70.36,
-          72.22,
-          70.9,
-          71.17,
-          70.73,
-          70.77,
-          71.27,
-          71.72,
-          73.14,
-          72.56,
-          71.89,
-          72.35,
-          72.24,
-          73.94,
-          74.24,
-          73.75,
-          72.59,
-          75.99,
-          75.83,
-          76.17,
-          77.24,
-          76.36,
-          76.27,
-          74.83,
-          76.02,
-          75.12,
-          73.71,
-          75.95,
-          73.68,
-          71.97,
-          69.25,
-          69.14,
-          70.17,
-          70.77,
-          70.88,
-          71.58,
-          72.06,
-          72.16,
-          72.31,
-          71.73,
-          71.58,
-          72.74,
-          71.64,
-          71.84
+          43.15,
+          41.37,
+          41.17,
+          40.63,
+          40.01,
+          39.51,
+          39.28,
+          39.54,
+          38.3,
+          37.21,
+          36.36,
+          36.88,
+          37.93,
+          38.29,
+          39.85,
+          39.33,
+          39.36,
+          39.91,
+          39.6,
+          38.45,
+          38.81,
+          38.32,
+          37.42,
+          37.17,
+          37.93,
+          37.91,
+          37.98,
+          36.87,
+          38.68,
+          39.53,
+          39.42,
+          41.52,
+          41.29,
+          42.69,
+          38.57,
+          37.62,
+          35.86,
+          34.44,
+          34.98,
+          35.16,
+          35.45,
+          36.37,
+          36.87,
+          37.8,
+          36.38,
+          35.71,
+          35.15,
+          32.44,
+          31.77,
+          33.38,
+          34.45,
+          35.43,
+          36.21,
+          36.55,
+          36.71,
+          36.99,
+          36.14,
+          35.64,
+          35.26,
+          35.62,
+          36.16,
+          34.88,
+          31.61
         ],
         "sma200": [
-          60.77,
-          60.87,
-          60.96,
-          61.02,
-          61.08,
-          61.14,
-          61.2,
-          61.26,
-          61.32,
-          61.38,
-          61.43,
-          61.47,
-          61.52,
-          61.58,
-          61.63,
-          61.69,
-          61.76,
-          61.82,
-          61.88,
-          61.94,
-          62.02,
-          62.08,
-          62.15,
-          62.21,
-          62.28,
-          62.34,
-          62.41,
-          62.48,
-          62.55,
-          62.62,
-          62.67,
-          62.72,
-          62.78,
-          62.84,
-          62.89,
-          62.95,
-          63.03,
-          63.1,
-          63.18,
-          63.25,
-          63.33,
-          63.41,
-          63.48,
-          63.56,
-          63.64,
-          63.71,
-          63.79,
-          63.84,
-          63.89,
-          63.93,
-          63.97,
-          64.02,
-          64.07,
-          64.12,
-          64.18,
-          64.25,
-          64.3,
-          64.36,
-          64.4,
-          64.45,
-          64.5,
-          64.56,
-          64.61
+          35.08,
+          35.15,
+          35.22,
+          35.29,
+          35.35,
+          35.4,
+          35.45,
+          35.5,
+          35.55,
+          35.59,
+          35.62,
+          35.66,
+          35.7,
+          35.76,
+          35.82,
+          35.88,
+          35.94,
+          36.01,
+          36.07,
+          36.12,
+          36.18,
+          36.24,
+          36.28,
+          36.33,
+          36.38,
+          36.42,
+          36.46,
+          36.5,
+          36.54,
+          36.59,
+          36.63,
+          36.69,
+          36.75,
+          36.8,
+          36.84,
+          36.87,
+          36.89,
+          36.9,
+          36.92,
+          36.94,
+          36.96,
+          36.98,
+          37.0,
+          37.02,
+          37.04,
+          37.05,
+          37.06,
+          37.04,
+          37.03,
+          37.02,
+          37.02,
+          37.03,
+          37.05,
+          37.07,
+          37.09,
+          37.11,
+          37.12,
+          37.12,
+          37.12,
+          37.13,
+          37.14,
+          37.15,
+          37.13
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "ROST",
-      "price": 193.05999755859375,
+      "price": 190.3300018310547,
       "score": 71,
       "strategy": "Death Cross",
       "cross_type": "50_200",
@@ -3760,12 +3760,12 @@
       "bars_ago": 2,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": -0.7,
-      "adr_pct": 3.76,
-      "fast_ma": 223.7,
-      "slow_ma": 225.28,
+      "separation_pct": -0.72,
+      "adr_pct": 3.82,
+      "fast_ma": 223.64,
+      "slow_ma": 225.26,
       "stacked": false,
-      "above_slow_ma_pct": -14.3,
+      "above_slow_ma_pct": -15.5,
       "setup": {
         "title": "Cross detail",
         "label": "Death Cross \u00b7 1 flips/6m \u00b7 ADR 3.8% \u00b7 2026-12-09, 2d ago",
@@ -3785,19 +3785,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$223.70"
+            "value": "$223.64"
           },
           {
             "label": "Slow MA",
-            "value": "$225.28"
+            "value": "$225.26"
           },
           {
             "label": "Separation",
-            "value": "-0.70%"
+            "value": "-0.72%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-14.3%",
+            "value": "-15.5%",
             "tone": null
           },
           {
@@ -3946,7 +3946,7 @@
           194.7,
           195.0,
           190.0,
-          193.1
+          190.3
         ],
         "sma200": [
           213.1,
@@ -4018,7 +4018,7 @@
     },
     {
       "symbol": "ALAB",
-      "price": 186.92999267578125,
+      "price": 187.07000732421875,
       "score": 70,
       "strategy": "Death Cross",
       "cross_type": "50_200",
@@ -4062,7 +4062,7 @@
       "days_to_cross": null,
       "flips_6m": 1,
       "separation_pct": -5.09,
-      "adr_pct": 9.71,
+      "adr_pct": 9.7,
       "fast_ma": 249.65,
       "slow_ma": 263.05,
       "stacked": false,
@@ -4247,7 +4247,7 @@
           181.2,
           192.2,
           179.5,
-          186.9
+          187.1
         ],
         "sma200": [
           229.2,
@@ -4319,7 +4319,7 @@
     },
     {
       "symbol": "ORLY",
-      "price": 91.20500183105469,
+      "price": 90.58999633789062,
       "score": 70,
       "strategy": "Golden Cross",
       "cross_type": "50_200",
@@ -4363,15 +4363,15 @@
       "bars_ago": 2,
       "days_to_cross": null,
       "flips_6m": 1,
-      "separation_pct": 0.38,
-      "adr_pct": 2.15,
-      "fast_ma": 90.35,
+      "separation_pct": 0.37,
+      "adr_pct": 2.2,
+      "fast_ma": 90.34,
       "slow_ma": 90.01,
       "stacked": false,
-      "above_slow_ma_pct": 1.3,
-      "entry": 91.20500183105469,
-      "stop_loss": 88.21183350448608,
-      "take_profit": 97.1913384841919,
+      "above_slow_ma_pct": 0.6,
+      "entry": 90.58999633789062,
+      "stop_loss": 88.20881997756958,
+      "take_profit": 95.35234905853272,
       "risk_reward_ratio": 2.0,
       "stop_basis": "structure",
       "setup": {
@@ -4393,7 +4393,7 @@
           },
           {
             "label": "Fast MA",
-            "value": "$90.35"
+            "value": "$90.34"
           },
           {
             "label": "Slow MA",
@@ -4401,11 +4401,11 @@
           },
           {
             "label": "Separation",
-            "value": "+0.38%"
+            "value": "+0.37%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+1.3%",
+            "value": "+0.6%",
             "tone": null
           },
           {
@@ -4554,7 +4554,7 @@
           90.07,
           91.14,
           90.95,
-          91.21
+          90.59
         ],
         "sma200": [
           91.76,
@@ -4625,310 +4625,8 @@
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
-      "symbol": "VLY",
-      "price": 12.3149995803833,
-      "score": 72,
-      "strategy": "Nearing 20/50 Breakdown",
-      "cross_type": "20_50",
-      "signal_state": "approaching",
-      "bias": "bearish",
-      "signal_label": "Nearing Bearish",
-      "signal_tone": "neg",
-      "dimensions": [
-        {
-          "key": "imminence",
-          "label": "Imminence",
-          "max": 28
-        },
-        {
-          "key": "convergence",
-          "label": "Convergence",
-          "max": 19
-        },
-        {
-          "key": "cleanliness",
-          "label": "Cleanliness",
-          "max": 18
-        },
-        {
-          "key": "confirmation",
-          "label": "Confirmation",
-          "max": 10
-        }
-      ],
-      "breakdown": {
-        "imminence": 25,
-        "convergence": 19,
-        "cleanliness": 18,
-        "confirmation": 10
-      },
-      "indexes": [
-        "IWM"
-      ],
-      "cross_date": null,
-      "bars_ago": 0,
-      "days_to_cross": 1.1,
-      "flips_6m": 2,
-      "separation_pct": 0.61,
-      "adr_pct": 2.6,
-      "fast_ma": 13.64,
-      "slow_ma": 13.55,
-      "stacked": false,
-      "above_slow_ma_pct": -9.1,
-      "setup": {
-        "title": "Cross detail",
-        "label": "Nearing 20/50 Breakdown \u00b7 2 flips/6m \u00b7 ADR 2.6% \u00b7 ~1.1d out",
-        "fields": [
-          {
-            "label": "Projected",
-            "value": "~1.1 sessions",
-            "tone": "pos"
-          },
-          {
-            "label": "Gap",
-            "value": "0.26 ATR"
-          },
-          {
-            "label": "Direction",
-            "value": "Bearish",
-            "tone": "neg"
-          },
-          {
-            "label": "Fast MA",
-            "value": "$13.64"
-          },
-          {
-            "label": "Slow MA",
-            "value": "$13.55"
-          },
-          {
-            "label": "Separation",
-            "value": "+0.61%"
-          },
-          {
-            "label": "Price vs slow MA",
-            "value": "-9.1%",
-            "tone": null
-          },
-          {
-            "label": "Flips (6m)",
-            "value": "2",
-            "tone": "pos"
-          },
-          {
-            "label": "ADR",
-            "value": "2.6%"
-          },
-          {
-            "label": "Both pairs",
-            "value": "no",
-            "tone": null
-          }
-        ]
-      },
-      "rank": 16,
-      "history": {
-        "dates": [
-          "2026-09-15",
-          "2026-09-16",
-          "2026-09-17",
-          "2026-09-18",
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
-          "2026-09-24",
-          "2026-09-25",
-          "2026-09-28",
-          "2026-09-29",
-          "2026-09-30",
-          "2026-10-01",
-          "2026-10-02",
-          "2026-10-05",
-          "2026-10-06",
-          "2026-10-07",
-          "2026-10-08",
-          "2026-10-09",
-          "2026-10-12",
-          "2026-10-13",
-          "2026-10-14",
-          "2026-10-15",
-          "2026-10-16",
-          "2026-10-19",
-          "2026-10-20",
-          "2026-10-21",
-          "2026-10-22",
-          "2026-10-23",
-          "2026-10-26",
-          "2026-10-27",
-          "2026-10-28",
-          "2026-10-29",
-          "2026-10-30",
-          "2026-11-02",
-          "2026-11-03",
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "closes": [
-          13.8,
-          13.54,
-          13.67,
-          13.59,
-          13.4,
-          13.12,
-          12.87,
-          12.96,
-          13.08,
-          12.78,
-          12.72,
-          12.62,
-          12.67,
-          12.82,
-          12.76,
-          12.67,
-          12.48,
-          12.75,
-          12.62,
-          12.64,
-          12.53,
-          12.41,
-          12.75,
-          12.66,
-          12.57,
-          12.89,
-          13.02,
-          13.81,
-          14.06,
-          14.05,
-          14.17,
-          14.1,
-          14.28,
-          14.14,
-          14.45,
-          14.27,
-          14.49,
-          14.06,
-          14.08,
-          14.3,
-          14.31,
-          14.4,
-          14.38,
-          14.34,
-          14.27,
-          14.09,
-          14.12,
-          13.88,
-          13.69,
-          13.86,
-          13.99,
-          14.18,
-          14.27,
-          14.04,
-          13.75,
-          13.69,
-          13.31,
-          13.21,
-          13.03,
-          13.24,
-          12.96,
-          12.47,
-          12.31
-        ],
-        "sma200": [
-          13.02,
-          13.03,
-          13.04,
-          13.06,
-          13.07,
-          13.08,
-          13.09,
-          13.1,
-          13.11,
-          13.11,
-          13.12,
-          13.13,
-          13.13,
-          13.14,
-          13.14,
-          13.15,
-          13.15,
-          13.16,
-          13.16,
-          13.17,
-          13.17,
-          13.18,
-          13.18,
-          13.19,
-          13.19,
-          13.2,
-          13.21,
-          13.22,
-          13.23,
-          13.24,
-          13.25,
-          13.27,
-          13.28,
-          13.29,
-          13.31,
-          13.32,
-          13.34,
-          13.35,
-          13.36,
-          13.37,
-          13.38,
-          13.39,
-          13.41,
-          13.42,
-          13.43,
-          13.43,
-          13.44,
-          13.45,
-          13.45,
-          13.45,
-          13.45,
-          13.46,
-          13.46,
-          13.47,
-          13.47,
-          13.47,
-          13.48,
-          13.48,
-          13.48,
-          13.48,
-          13.48,
-          13.48,
-          13.48
-        ]
-      },
-      "reasoning": "[reasoning unavailable: API error 400]"
-    },
-    {
       "symbol": "OGS",
-      "price": 84.9000015258789,
+      "price": 83.52999877929688,
       "score": 69,
       "strategy": "Nearing Golden Cross",
       "cross_type": "50_200",
@@ -4969,21 +4667,21 @@
       ],
       "cross_date": null,
       "bars_ago": 0,
-      "days_to_cross": 1.7,
+      "days_to_cross": 1.8,
       "flips_6m": 1,
-      "separation_pct": -0.58,
-      "adr_pct": 1.7,
-      "fast_ma": 79.44,
-      "slow_ma": 79.9,
+      "separation_pct": -0.61,
+      "adr_pct": 1.79,
+      "fast_ma": 79.41,
+      "slow_ma": 79.89,
       "stacked": false,
-      "above_slow_ma_pct": 6.3,
+      "above_slow_ma_pct": 4.6,
       "setup": {
         "title": "Cross detail",
-        "label": "Nearing Golden Cross \u00b7 1 flips/6m \u00b7 ADR 1.7% \u00b7 ~1.7d out",
+        "label": "Nearing Golden Cross \u00b7 1 flips/6m \u00b7 ADR 1.8% \u00b7 ~1.8d out",
         "fields": [
           {
             "label": "Projected",
-            "value": "~1.7 sessions",
+            "value": "~1.8 sessions",
             "tone": "pos"
           },
           {
@@ -4997,19 +4695,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$79.44"
+            "value": "$79.41"
           },
           {
             "label": "Slow MA",
-            "value": "$79.90"
+            "value": "$79.89"
           },
           {
             "label": "Separation",
-            "value": "-0.58%"
+            "value": "-0.61%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "+6.3%",
+            "value": "+4.6%",
             "tone": null
           },
           {
@@ -5019,7 +4717,7 @@
           },
           {
             "label": "ADR",
-            "value": "1.7%"
+            "value": "1.8%"
           },
           {
             "label": "Both pairs",
@@ -5028,7 +4726,7 @@
           }
         ]
       },
-      "rank": 17,
+      "rank": 16,
       "history": {
         "dates": [
           "2026-09-15",
@@ -5158,7 +4856,7 @@
           85.19,
           85.69,
           85.41,
-          84.9
+          83.53
         ],
         "sma200": [
           79.68,
@@ -5223,14 +4921,618 @@
           79.88,
           79.89,
           79.9,
-          79.9
+          79.89
+        ]
+      },
+      "reasoning": "[reasoning unavailable: API error 400]"
+    },
+    {
+      "symbol": "ETR",
+      "price": 100.44000244140625,
+      "score": 68,
+      "strategy": "Nearing 20/50 Breakdown",
+      "cross_type": "20_50",
+      "signal_state": "approaching",
+      "bias": "bearish",
+      "signal_label": "Nearing Bearish",
+      "signal_tone": "neg",
+      "dimensions": [
+        {
+          "key": "imminence",
+          "label": "Imminence",
+          "max": 28
+        },
+        {
+          "key": "convergence",
+          "label": "Convergence",
+          "max": 19
+        },
+        {
+          "key": "cleanliness",
+          "label": "Cleanliness",
+          "max": 18
+        },
+        {
+          "key": "confirmation",
+          "label": "Confirmation",
+          "max": 10
+        }
+      ],
+      "breakdown": {
+        "imminence": 24,
+        "convergence": 19,
+        "cleanliness": 15,
+        "confirmation": 10
+      },
+      "indexes": [
+        "SPX"
+      ],
+      "cross_date": null,
+      "bars_ago": 0,
+      "days_to_cross": 1.6,
+      "flips_6m": 3,
+      "separation_pct": 0.62,
+      "adr_pct": 2.24,
+      "fast_ma": 107.41,
+      "slow_ma": 106.76,
+      "stacked": true,
+      "above_slow_ma_pct": -5.9,
+      "setup": {
+        "title": "Cross detail",
+        "label": "Nearing 20/50 Breakdown \u00b7 3 flips/6m \u00b7 ADR 2.2% \u00b7 ~1.6d out",
+        "fields": [
+          {
+            "label": "Projected",
+            "value": "~1.6 sessions",
+            "tone": "pos"
+          },
+          {
+            "label": "Gap",
+            "value": "0.29 ATR"
+          },
+          {
+            "label": "Direction",
+            "value": "Bearish",
+            "tone": "neg"
+          },
+          {
+            "label": "Fast MA",
+            "value": "$107.41"
+          },
+          {
+            "label": "Slow MA",
+            "value": "$106.76"
+          },
+          {
+            "label": "Separation",
+            "value": "+0.62%"
+          },
+          {
+            "label": "Price vs slow MA",
+            "value": "-5.9%",
+            "tone": null
+          },
+          {
+            "label": "Flips (6m)",
+            "value": "3",
+            "tone": null
+          },
+          {
+            "label": "ADR",
+            "value": "2.2%"
+          },
+          {
+            "label": "Both pairs",
+            "value": "yes",
+            "tone": "pos"
+          }
+        ]
+      },
+      "rank": 17,
+      "history": {
+        "dates": [
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-21",
+          "2026-09-22",
+          "2026-09-23",
+          "2026-09-24",
+          "2026-09-25",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "2026-10-26",
+          "2026-10-27",
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "closes": [
+          102.3,
+          101.7,
+          102.7,
+          101.4,
+          101.0,
+          100.5,
+          98.63,
+          97.56,
+          97.97,
+          97.5,
+          99.15,
+          98.66,
+          99.79,
+          100.3,
+          100.2,
+          102.6,
+          102.2,
+          101.9,
+          102.2,
+          103.4,
+          104.4,
+          103.9,
+          103.3,
+          104.5,
+          103.2,
+          104.5,
+          105.4,
+          107.5,
+          106.7,
+          106.8,
+          107.8,
+          107.2,
+          109.3,
+          109.4,
+          109.2,
+          108.3,
+          111.2,
+          109.6,
+          109.9,
+          111.1,
+          111.0,
+          111.3,
+          111.3,
+          111.2,
+          110.2,
+          107.6,
+          108.0,
+          106.2,
+          104.4,
+          107.3,
+          105.9,
+          107.3,
+          107.9,
+          107.9,
+          109.0,
+          109.7,
+          110.1,
+          110.0,
+          107.3,
+          106.3,
+          107.0,
+          104.5,
+          100.4
+        ],
+        "sma200": [
+          104.2,
+          104.2,
+          104.3,
+          104.3,
+          104.4,
+          104.4,
+          104.5,
+          104.5,
+          104.5,
+          104.6,
+          104.6,
+          104.6,
+          104.7,
+          104.7,
+          104.8,
+          104.8,
+          104.9,
+          105.0,
+          105.0,
+          105.1,
+          105.2,
+          105.2,
+          105.3,
+          105.4,
+          105.4,
+          105.5,
+          105.6,
+          105.6,
+          105.7,
+          105.8,
+          105.9,
+          106.0,
+          106.1,
+          106.1,
+          106.2,
+          106.3,
+          106.4,
+          106.5,
+          106.6,
+          106.7,
+          106.8,
+          106.8,
+          106.9,
+          107.0,
+          107.1,
+          107.2,
+          107.2,
+          107.3,
+          107.3,
+          107.4,
+          107.4,
+          107.5,
+          107.5,
+          107.6,
+          107.6,
+          107.6,
+          107.7,
+          107.7,
+          107.8,
+          107.8,
+          107.8,
+          107.8,
+          107.8
+        ]
+      },
+      "reasoning": "[reasoning unavailable: API error 400]"
+    },
+    {
+      "symbol": "SHOO",
+      "price": 32.400001525878906,
+      "score": 68,
+      "strategy": "Nearing Death Cross",
+      "cross_type": "50_200",
+      "signal_state": "approaching",
+      "bias": "bearish",
+      "signal_label": "Nearing Bearish",
+      "signal_tone": "neg",
+      "dimensions": [
+        {
+          "key": "imminence",
+          "label": "Imminence",
+          "max": 28
+        },
+        {
+          "key": "convergence",
+          "label": "Convergence",
+          "max": 19
+        },
+        {
+          "key": "cleanliness",
+          "label": "Cleanliness",
+          "max": 18
+        },
+        {
+          "key": "confirmation",
+          "label": "Confirmation",
+          "max": 10
+        }
+      ],
+      "breakdown": {
+        "imminence": 21,
+        "convergence": 19,
+        "cleanliness": 18,
+        "confirmation": 10
+      },
+      "indexes": [
+        "IWM"
+      ],
+      "cross_date": null,
+      "bars_ago": 0,
+      "days_to_cross": 2.5,
+      "flips_6m": 0,
+      "separation_pct": 1.29,
+      "adr_pct": 5.56,
+      "fast_ma": 41.19,
+      "slow_ma": 40.66,
+      "stacked": false,
+      "above_slow_ma_pct": -20.3,
+      "setup": {
+        "title": "Cross detail",
+        "label": "Nearing Death Cross \u00b7 0 flips/6m \u00b7 ADR 5.6% \u00b7 ~2.5d out",
+        "fields": [
+          {
+            "label": "Projected",
+            "value": "~2.5 sessions",
+            "tone": "pos"
+          },
+          {
+            "label": "Gap",
+            "value": "0.29 ATR"
+          },
+          {
+            "label": "Direction",
+            "value": "Bearish",
+            "tone": "neg"
+          },
+          {
+            "label": "Fast MA",
+            "value": "$41.19"
+          },
+          {
+            "label": "Slow MA",
+            "value": "$40.66"
+          },
+          {
+            "label": "Separation",
+            "value": "+1.29%"
+          },
+          {
+            "label": "Price vs slow MA",
+            "value": "-20.3%",
+            "tone": null
+          },
+          {
+            "label": "Flips (6m)",
+            "value": "0",
+            "tone": "pos"
+          },
+          {
+            "label": "ADR",
+            "value": "5.6%"
+          },
+          {
+            "label": "Both pairs",
+            "value": "no",
+            "tone": null
+          }
+        ]
+      },
+      "rank": 18,
+      "history": {
+        "dates": [
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-21",
+          "2026-09-22",
+          "2026-09-23",
+          "2026-09-24",
+          "2026-09-25",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "2026-10-26",
+          "2026-10-27",
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "closes": [
+          40.21,
+          41.25,
+          41.54,
+          41.85,
+          42.56,
+          44.17,
+          43.13,
+          43.95,
+          44.78,
+          44.62,
+          44.86,
+          44.49,
+          45.4,
+          45.68,
+          45.39,
+          45.29,
+          44.32,
+          43.92,
+          44.02,
+          44.43,
+          44.47,
+          44.46,
+          45.95,
+          44.99,
+          44.68,
+          44.78,
+          44.41,
+          44.14,
+          42.94,
+          42.49,
+          42.51,
+          42.41,
+          44.65,
+          43.23,
+          43.26,
+          43.75,
+          46.69,
+          38.76,
+          39.25,
+          42.57,
+          42.26,
+          42.43,
+          40.92,
+          41.74,
+          40.72,
+          39.97,
+          42.29,
+          40.3,
+          39.34,
+          40.53,
+          40.16,
+          39.51,
+          40.5,
+          38.18,
+          36.12,
+          35.29,
+          34.95,
+          34.37,
+          33.25,
+          33.04,
+          34.34,
+          33.37,
+          32.4
+        ],
+        "sma200": [
+          40.55,
+          40.55,
+          40.56,
+          40.56,
+          40.57,
+          40.57,
+          40.58,
+          40.59,
+          40.6,
+          40.61,
+          40.62,
+          40.63,
+          40.64,
+          40.66,
+          40.67,
+          40.69,
+          40.7,
+          40.71,
+          40.71,
+          40.73,
+          40.74,
+          40.75,
+          40.77,
+          40.79,
+          40.81,
+          40.83,
+          40.84,
+          40.85,
+          40.84,
+          40.83,
+          40.83,
+          40.82,
+          40.82,
+          40.81,
+          40.8,
+          40.8,
+          40.81,
+          40.78,
+          40.76,
+          40.75,
+          40.74,
+          40.73,
+          40.73,
+          40.72,
+          40.71,
+          40.69,
+          40.69,
+          40.7,
+          40.73,
+          40.76,
+          40.78,
+          40.8,
+          40.81,
+          40.81,
+          40.8,
+          40.78,
+          40.77,
+          40.75,
+          40.72,
+          40.7,
+          40.69,
+          40.68,
+          40.66
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "NOW",
-      "price": 76.875,
+      "price": 75.55000305175781,
       "score": 67,
       "strategy": "Nearing Death Cross",
       "cross_type": "50_200",
@@ -5273,15 +5575,15 @@
       "bars_ago": 0,
       "days_to_cross": 2.0,
       "flips_6m": 1,
-      "separation_pct": 1.69,
-      "adr_pct": 5.16,
-      "fast_ma": 113.93,
-      "slow_ma": 112.04,
+      "separation_pct": 1.67,
+      "adr_pct": 5.32,
+      "fast_ma": 113.9,
+      "slow_ma": 112.03,
       "stacked": false,
-      "above_slow_ma_pct": -31.4,
+      "above_slow_ma_pct": -32.6,
       "setup": {
         "title": "Cross detail",
-        "label": "Nearing Death Cross \u00b7 1 flips/6m \u00b7 ADR 5.2% \u00b7 ~2d out",
+        "label": "Nearing Death Cross \u00b7 1 flips/6m \u00b7 ADR 5.3% \u00b7 ~2d out",
         "fields": [
           {
             "label": "Projected",
@@ -5290,7 +5592,7 @@
           },
           {
             "label": "Gap",
-            "value": "0.48 ATR"
+            "value": "0.46 ATR"
           },
           {
             "label": "Direction",
@@ -5299,19 +5601,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$113.93"
+            "value": "$113.90"
           },
           {
             "label": "Slow MA",
-            "value": "$112.04"
+            "value": "$112.03"
           },
           {
             "label": "Separation",
-            "value": "+1.69%"
+            "value": "+1.67%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-31.4%",
+            "value": "-32.6%",
             "tone": "neg"
           },
           {
@@ -5321,7 +5623,7 @@
           },
           {
             "label": "ADR",
-            "value": "5.2%"
+            "value": "5.3%"
           },
           {
             "label": "Both pairs",
@@ -5330,7 +5632,7 @@
           }
         ]
       },
-      "rank": 18,
+      "rank": 19,
       "history": {
         "dates": [
           "2026-09-15",
@@ -5460,7 +5762,7 @@
           86.17,
           83.98,
           79.95,
-          76.88
+          75.55
         ],
         "sma200": [
           117.8,
@@ -5531,310 +5833,8 @@
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
-      "symbol": "PPL",
-      "price": 33.3650016784668,
-      "score": 67,
-      "strategy": "Nearing 20/50 Breakdown",
-      "cross_type": "20_50",
-      "signal_state": "approaching",
-      "bias": "bearish",
-      "signal_label": "Nearing Bearish",
-      "signal_tone": "neg",
-      "dimensions": [
-        {
-          "key": "imminence",
-          "label": "Imminence",
-          "max": 28
-        },
-        {
-          "key": "convergence",
-          "label": "Convergence",
-          "max": 19
-        },
-        {
-          "key": "cleanliness",
-          "label": "Cleanliness",
-          "max": 18
-        },
-        {
-          "key": "confirmation",
-          "label": "Confirmation",
-          "max": 10
-        }
-      ],
-      "breakdown": {
-        "imminence": 23,
-        "convergence": 19,
-        "cleanliness": 15,
-        "confirmation": 10
-      },
-      "indexes": [
-        "SPX"
-      ],
-      "cross_date": null,
-      "bars_ago": 0,
-      "days_to_cross": 1.7,
-      "flips_6m": 3,
-      "separation_pct": 0.44,
-      "adr_pct": 1.55,
-      "fast_ma": 34.86,
-      "slow_ma": 34.71,
-      "stacked": false,
-      "above_slow_ma_pct": -3.9,
-      "setup": {
-        "title": "Cross detail",
-        "label": "Nearing 20/50 Breakdown \u00b7 3 flips/6m \u00b7 ADR 1.5% \u00b7 ~1.7d out",
-        "fields": [
-          {
-            "label": "Projected",
-            "value": "~1.7 sessions",
-            "tone": "pos"
-          },
-          {
-            "label": "Gap",
-            "value": "0.29 ATR"
-          },
-          {
-            "label": "Direction",
-            "value": "Bearish",
-            "tone": "neg"
-          },
-          {
-            "label": "Fast MA",
-            "value": "$34.86"
-          },
-          {
-            "label": "Slow MA",
-            "value": "$34.71"
-          },
-          {
-            "label": "Separation",
-            "value": "+0.44%"
-          },
-          {
-            "label": "Price vs slow MA",
-            "value": "-3.9%",
-            "tone": null
-          },
-          {
-            "label": "Flips (6m)",
-            "value": "3",
-            "tone": null
-          },
-          {
-            "label": "ADR",
-            "value": "1.5%"
-          },
-          {
-            "label": "Both pairs",
-            "value": "no",
-            "tone": null
-          }
-        ]
-      },
-      "rank": 19,
-      "history": {
-        "dates": [
-          "2026-09-15",
-          "2026-09-16",
-          "2026-09-17",
-          "2026-09-18",
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
-          "2026-09-24",
-          "2026-09-25",
-          "2026-09-28",
-          "2026-09-29",
-          "2026-09-30",
-          "2026-10-01",
-          "2026-10-02",
-          "2026-10-05",
-          "2026-10-06",
-          "2026-10-07",
-          "2026-10-08",
-          "2026-10-09",
-          "2026-10-12",
-          "2026-10-13",
-          "2026-10-14",
-          "2026-10-15",
-          "2026-10-16",
-          "2026-10-19",
-          "2026-10-20",
-          "2026-10-21",
-          "2026-10-22",
-          "2026-10-23",
-          "2026-10-26",
-          "2026-10-27",
-          "2026-10-28",
-          "2026-10-29",
-          "2026-10-30",
-          "2026-11-02",
-          "2026-11-03",
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "closes": [
-          32.96,
-          33.14,
-          33.32,
-          33.07,
-          32.78,
-          32.61,
-          31.99,
-          31.71,
-          31.77,
-          31.85,
-          32.31,
-          32.62,
-          32.49,
-          32.53,
-          32.68,
-          33.42,
-          33.67,
-          33.82,
-          33.97,
-          34.06,
-          34.35,
-          34.46,
-          34.2,
-          34.88,
-          34.03,
-          34.33,
-          34.3,
-          35.06,
-          34.69,
-          34.63,
-          34.89,
-          34.8,
-          35.34,
-          35.36,
-          35.84,
-          35.42,
-          35.43,
-          35.7,
-          35.51,
-          35.41,
-          35.43,
-          35.09,
-          34.92,
-          35.38,
-          35.51,
-          34.9,
-          34.81,
-          34.43,
-          34.37,
-          34.91,
-          34.87,
-          35.09,
-          35.08,
-          34.84,
-          34.91,
-          35.34,
-          35.45,
-          35.53,
-          35.33,
-          34.95,
-          34.46,
-          33.72,
-          33.37
-        ],
-        "sma200": [
-          35.35,
-          35.34,
-          35.33,
-          35.32,
-          35.31,
-          35.31,
-          35.31,
-          35.3,
-          35.3,
-          35.29,
-          35.29,
-          35.3,
-          35.29,
-          35.29,
-          35.29,
-          35.29,
-          35.29,
-          35.29,
-          35.3,
-          35.3,
-          35.3,
-          35.3,
-          35.3,
-          35.31,
-          35.31,
-          35.31,
-          35.31,
-          35.32,
-          35.32,
-          35.33,
-          35.34,
-          35.34,
-          35.35,
-          35.35,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.35,
-          35.35,
-          35.35,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.36,
-          35.35,
-          35.35,
-          35.35,
-          35.34,
-          35.34,
-          35.33,
-          35.32,
-          35.3,
-          35.28
-        ]
-      },
-      "reasoning": "[reasoning unavailable: API error 400]"
-    },
-    {
       "symbol": "DGII",
-      "price": 57.630001068115234,
+      "price": 57.88999938964844,
       "score": 67,
       "strategy": "Nearing Death Cross",
       "cross_type": "50_200",
@@ -5878,11 +5878,11 @@
       "days_to_cross": 1.7,
       "flips_6m": 0,
       "separation_pct": 1.09,
-      "adr_pct": 4.41,
-      "fast_ma": 65.67,
+      "adr_pct": 4.39,
+      "fast_ma": 65.68,
       "slow_ma": 64.97,
       "stacked": false,
-      "above_slow_ma_pct": -11.3,
+      "above_slow_ma_pct": -10.9,
       "setup": {
         "title": "Cross detail",
         "label": "Nearing Death Cross \u00b7 0 flips/6m \u00b7 ADR 4.4% \u00b7 ~1.7d out",
@@ -5903,7 +5903,7 @@
           },
           {
             "label": "Fast MA",
-            "value": "$65.67"
+            "value": "$65.68"
           },
           {
             "label": "Slow MA",
@@ -5915,7 +5915,7 @@
           },
           {
             "label": "Price vs slow MA",
-            "value": "-11.3%",
+            "value": "-10.9%",
             "tone": null
           },
           {
@@ -6064,7 +6064,7 @@
           57.62,
           58.17,
           55.7,
-          57.63
+          57.89
         ],
         "sma200": [
           57.96,
@@ -6135,310 +6135,8 @@
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
-      "symbol": "ETR",
-      "price": 101.91999816894531,
-      "score": 66,
-      "strategy": "Nearing 20/50 Breakdown",
-      "cross_type": "20_50",
-      "signal_state": "approaching",
-      "bias": "bearish",
-      "signal_label": "Nearing Bearish",
-      "signal_tone": "neg",
-      "dimensions": [
-        {
-          "key": "imminence",
-          "label": "Imminence",
-          "max": 28
-        },
-        {
-          "key": "convergence",
-          "label": "Convergence",
-          "max": 19
-        },
-        {
-          "key": "cleanliness",
-          "label": "Cleanliness",
-          "max": 18
-        },
-        {
-          "key": "confirmation",
-          "label": "Confirmation",
-          "max": 10
-        }
-      ],
-      "breakdown": {
-        "imminence": 23,
-        "convergence": 18,
-        "cleanliness": 15,
-        "confirmation": 10
-      },
-      "indexes": [
-        "SPX"
-      ],
-      "cross_date": null,
-      "bars_ago": 0,
-      "days_to_cross": 1.7,
-      "flips_6m": 3,
-      "separation_pct": 0.66,
-      "adr_pct": 2.14,
-      "fast_ma": 107.49,
-      "slow_ma": 106.79,
-      "stacked": true,
-      "above_slow_ma_pct": -4.6,
-      "setup": {
-        "title": "Cross detail",
-        "label": "Nearing 20/50 Breakdown \u00b7 3 flips/6m \u00b7 ADR 2.1% \u00b7 ~1.7d out",
-        "fields": [
-          {
-            "label": "Projected",
-            "value": "~1.7 sessions",
-            "tone": "pos"
-          },
-          {
-            "label": "Gap",
-            "value": "0.32 ATR"
-          },
-          {
-            "label": "Direction",
-            "value": "Bearish",
-            "tone": "neg"
-          },
-          {
-            "label": "Fast MA",
-            "value": "$107.49"
-          },
-          {
-            "label": "Slow MA",
-            "value": "$106.79"
-          },
-          {
-            "label": "Separation",
-            "value": "+0.66%"
-          },
-          {
-            "label": "Price vs slow MA",
-            "value": "-4.6%",
-            "tone": null
-          },
-          {
-            "label": "Flips (6m)",
-            "value": "3",
-            "tone": null
-          },
-          {
-            "label": "ADR",
-            "value": "2.1%"
-          },
-          {
-            "label": "Both pairs",
-            "value": "yes",
-            "tone": "pos"
-          }
-        ]
-      },
-      "rank": 21,
-      "history": {
-        "dates": [
-          "2026-09-15",
-          "2026-09-16",
-          "2026-09-17",
-          "2026-09-18",
-          "2026-09-21",
-          "2026-09-22",
-          "2026-09-23",
-          "2026-09-24",
-          "2026-09-25",
-          "2026-09-28",
-          "2026-09-29",
-          "2026-09-30",
-          "2026-10-01",
-          "2026-10-02",
-          "2026-10-05",
-          "2026-10-06",
-          "2026-10-07",
-          "2026-10-08",
-          "2026-10-09",
-          "2026-10-12",
-          "2026-10-13",
-          "2026-10-14",
-          "2026-10-15",
-          "2026-10-16",
-          "2026-10-19",
-          "2026-10-20",
-          "2026-10-21",
-          "2026-10-22",
-          "2026-10-23",
-          "2026-10-26",
-          "2026-10-27",
-          "2026-10-28",
-          "2026-10-29",
-          "2026-10-30",
-          "2026-11-02",
-          "2026-11-03",
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11"
-        ],
-        "closes": [
-          102.3,
-          101.7,
-          102.7,
-          101.4,
-          101.0,
-          100.5,
-          98.63,
-          97.56,
-          97.97,
-          97.5,
-          99.15,
-          98.66,
-          99.79,
-          100.3,
-          100.2,
-          102.6,
-          102.2,
-          101.9,
-          102.2,
-          103.4,
-          104.4,
-          103.9,
-          103.3,
-          104.5,
-          103.2,
-          104.5,
-          105.4,
-          107.5,
-          106.7,
-          106.8,
-          107.8,
-          107.2,
-          109.3,
-          109.4,
-          109.2,
-          108.3,
-          111.2,
-          109.6,
-          109.9,
-          111.1,
-          111.0,
-          111.3,
-          111.3,
-          111.2,
-          110.2,
-          107.6,
-          108.0,
-          106.2,
-          104.4,
-          107.3,
-          105.9,
-          107.3,
-          107.9,
-          107.9,
-          109.0,
-          109.7,
-          110.1,
-          110.0,
-          107.3,
-          106.3,
-          107.0,
-          104.5,
-          101.9
-        ],
-        "sma200": [
-          104.2,
-          104.2,
-          104.3,
-          104.3,
-          104.4,
-          104.4,
-          104.5,
-          104.5,
-          104.5,
-          104.6,
-          104.6,
-          104.6,
-          104.7,
-          104.7,
-          104.8,
-          104.8,
-          104.9,
-          105.0,
-          105.0,
-          105.1,
-          105.2,
-          105.2,
-          105.3,
-          105.4,
-          105.4,
-          105.5,
-          105.6,
-          105.6,
-          105.7,
-          105.8,
-          105.9,
-          106.0,
-          106.1,
-          106.1,
-          106.2,
-          106.3,
-          106.4,
-          106.5,
-          106.6,
-          106.7,
-          106.8,
-          106.8,
-          106.9,
-          107.0,
-          107.1,
-          107.2,
-          107.2,
-          107.3,
-          107.3,
-          107.4,
-          107.4,
-          107.5,
-          107.5,
-          107.6,
-          107.6,
-          107.6,
-          107.7,
-          107.7,
-          107.8,
-          107.8,
-          107.8,
-          107.8,
-          107.8
-        ]
-      },
-      "reasoning": "[reasoning unavailable: API error 400]"
-    },
-    {
       "symbol": "KDP",
-      "price": 33.33000183105469,
+      "price": 32.939998626708984,
       "score": 66,
       "strategy": "Nearing 20/50 Breakdown",
       "cross_type": "20_50",
@@ -6482,15 +6180,15 @@
       "bars_ago": 0,
       "days_to_cross": 1.2,
       "flips_6m": 4,
-      "separation_pct": 0.74,
-      "adr_pct": 2.79,
-      "fast_ma": 34.85,
+      "separation_pct": 0.71,
+      "adr_pct": 2.85,
+      "fast_ma": 34.83,
       "slow_ma": 34.59,
       "stacked": false,
-      "above_slow_ma_pct": -3.7,
+      "above_slow_ma_pct": -4.8,
       "setup": {
         "title": "Cross detail",
-        "label": "Nearing 20/50 Breakdown \u00b7 4 flips/6m \u00b7 ADR 2.8% \u00b7 ~1.2d out",
+        "label": "Nearing 20/50 Breakdown \u00b7 4 flips/6m \u00b7 ADR 2.9% \u00b7 ~1.2d out",
         "fields": [
           {
             "label": "Projected",
@@ -6499,7 +6197,7 @@
           },
           {
             "label": "Gap",
-            "value": "0.28 ATR"
+            "value": "0.26 ATR"
           },
           {
             "label": "Direction",
@@ -6508,7 +6206,7 @@
           },
           {
             "label": "Fast MA",
-            "value": "$34.85"
+            "value": "$34.83"
           },
           {
             "label": "Slow MA",
@@ -6516,11 +6214,11 @@
           },
           {
             "label": "Separation",
-            "value": "+0.74%"
+            "value": "+0.71%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-3.7%",
+            "value": "-4.8%",
             "tone": null
           },
           {
@@ -6530,7 +6228,7 @@
           },
           {
             "label": "ADR",
-            "value": "2.8%"
+            "value": "2.9%"
           },
           {
             "label": "Both pairs",
@@ -6539,7 +6237,7 @@
           }
         ]
       },
-      "rank": 22,
+      "rank": 21,
       "history": {
         "dates": [
           "2026-09-15",
@@ -6669,7 +6367,7 @@
           34.59,
           34.18,
           33.09,
-          33.33
+          32.94
         ],
         "sma200": [
           28.79,
@@ -6741,8 +6439,8 @@
     },
     {
       "symbol": "MU",
-      "price": 761.0700073242188,
-      "score": 63,
+      "price": 756.75,
+      "score": 64,
       "strategy": "Nearing Death Cross",
       "cross_type": "50_200",
       "signal_state": "approaching",
@@ -6772,7 +6470,7 @@
         }
       ],
       "breakdown": {
-        "imminence": 19,
+        "imminence": 20,
         "convergence": 16,
         "cleanliness": 18,
         "confirmation": 10
@@ -6783,21 +6481,21 @@
       ],
       "cross_date": null,
       "bars_ago": 0,
-      "days_to_cross": 3.1,
+      "days_to_cross": 3.0,
       "flips_6m": 0,
-      "separation_pct": 3.35,
-      "adr_pct": 6.48,
-      "fast_ma": 819.05,
-      "slow_ma": 792.54,
+      "separation_pct": 3.34,
+      "adr_pct": 6.52,
+      "fast_ma": 818.97,
+      "slow_ma": 792.52,
       "stacked": false,
-      "above_slow_ma_pct": -4.0,
+      "above_slow_ma_pct": -4.5,
       "setup": {
         "title": "Cross detail",
-        "label": "Nearing Death Cross \u00b7 0 flips/6m \u00b7 ADR 6.5% \u00b7 ~3.1d out",
+        "label": "Nearing Death Cross \u00b7 0 flips/6m \u00b7 ADR 6.5% \u00b7 ~3d out",
         "fields": [
           {
             "label": "Projected",
-            "value": "~3.1 sessions",
+            "value": "~3 sessions",
             "tone": "pos"
           },
           {
@@ -6811,19 +6509,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$819.05"
+            "value": "$818.97"
           },
           {
             "label": "Slow MA",
-            "value": "$792.54"
+            "value": "$792.52"
           },
           {
             "label": "Separation",
-            "value": "+3.35%"
+            "value": "+3.34%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-4.0%",
+            "value": "-4.5%",
             "tone": null
           },
           {
@@ -6842,7 +6540,7 @@
           }
         ]
       },
-      "rank": 23,
+      "rank": 22,
       "history": {
         "dates": [
           "2026-09-15",
@@ -6972,7 +6670,7 @@
           665.2,
           739.1,
           709.8,
-          761.1
+          756.8
         ],
         "sma200": [
           628.9,
@@ -7044,8 +6742,8 @@
     },
     {
       "symbol": "AEP",
-      "price": 123.26000213623047,
-      "score": 58,
+      "price": 121.16999816894531,
+      "score": 60,
       "strategy": "Nearing 20/50 Breakdown",
       "cross_type": "20_50",
       "signal_state": "approaching",
@@ -7075,8 +6773,8 @@
         }
       ],
       "breakdown": {
-        "imminence": 18,
-        "convergence": 17,
+        "imminence": 19,
+        "convergence": 18,
         "cleanliness": 15,
         "confirmation": 8
       },
@@ -7086,26 +6784,26 @@
       ],
       "cross_date": null,
       "bars_ago": 0,
-      "days_to_cross": 3.5,
+      "days_to_cross": 3.1,
       "flips_6m": 3,
-      "separation_pct": 0.71,
-      "adr_pct": 1.78,
-      "fast_ma": 127.28,
-      "slow_ma": 126.39,
+      "separation_pct": 0.66,
+      "adr_pct": 1.89,
+      "fast_ma": 127.18,
+      "slow_ma": 126.35,
       "stacked": true,
-      "above_slow_ma_pct": -2.5,
+      "above_slow_ma_pct": -4.1,
       "setup": {
         "title": "Cross detail",
-        "label": "Nearing 20/50 Breakdown \u00b7 3 flips/6m \u00b7 ADR 1.8% \u00b7 ~3.5d out",
+        "label": "Nearing 20/50 Breakdown \u00b7 3 flips/6m \u00b7 ADR 1.9% \u00b7 ~3.1d out",
         "fields": [
           {
             "label": "Projected",
-            "value": "~3.5 sessions",
+            "value": "~3.1 sessions",
             "tone": "pos"
           },
           {
             "label": "Gap",
-            "value": "0.41 ATR"
+            "value": "0.36 ATR"
           },
           {
             "label": "Direction",
@@ -7114,19 +6812,19 @@
           },
           {
             "label": "Fast MA",
-            "value": "$127.28"
+            "value": "$127.18"
           },
           {
             "label": "Slow MA",
-            "value": "$126.39"
+            "value": "$126.35"
           },
           {
             "label": "Separation",
-            "value": "+0.71%"
+            "value": "+0.66%"
           },
           {
             "label": "Price vs slow MA",
-            "value": "-2.5%",
+            "value": "-4.1%",
             "tone": null
           },
           {
@@ -7136,7 +6834,7 @@
           },
           {
             "label": "ADR",
-            "value": "1.8%"
+            "value": "1.9%"
           },
           {
             "label": "Both pairs",
@@ -7145,7 +6843,7 @@
           }
         ]
       },
-      "rank": 24,
+      "rank": 23,
       "history": {
         "dates": [
           "2026-09-15",
@@ -7275,7 +6973,7 @@
           126.2,
           127.7,
           124.1,
-          123.3
+          121.2
         ],
         "sma200": [
           124.4,
