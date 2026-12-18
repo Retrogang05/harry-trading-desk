@@ -6,7 +6,7 @@
     "description": "Well-formed bull flags: forming flags with trigger and stop, and breakouts on volume with a trade.",
     "accent": "#a87f9a"
   },
-  "scan_date": "2026-12-17T08:11:34.067383",
+  "scan_date": "2026-12-18T07:53:34.303763",
   "dimensions": [
     {
       "key": "breakout",
@@ -41,7 +41,7 @@
   "context": [
     {
       "label": "Data as of",
-      "value": "2026-12-16"
+      "value": "2026-12-17"
     },
     {
       "label": "Universe",
@@ -75,7 +75,7 @@
   "opportunities": [
     {
       "symbol": "GEO",
-      "price": 32.90999984741211,
+      "price": 34.529998779296875,
       "score": 32,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -111,7 +111,7 @@
       "indexes": [
         "IWM"
       ],
-      "day_move_pct": 0.06,
+      "day_move_pct": 4.92,
       "flag": {
         "pole_top": 35.0,
         "pole_low": 28.65999984741211,
@@ -150,7 +150,7 @@
           },
           {
             "label": "To trigger",
-            "value": "+3.7%",
+            "value": "-1.2%",
             "tone": null
           },
           {
@@ -180,16 +180,16 @@
           },
           {
             "label": "Today volume",
-            "value": "0.8x avg",
+            "value": "1.2x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "0.7% to stop"
+            "value": "5.3% to stop"
           },
           {
             "label": "Today",
-            "value": "+0.1%",
+            "value": "+4.9%",
             "tone": "pos"
           }
         ]
@@ -197,7 +197,6 @@
       "rank": 1,
       "history": {
         "dates": [
-          "2026-09-18",
           "2026-09-21",
           "2026-09-22",
           "2026-09-23",
@@ -259,10 +258,10 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-15",
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ],
         "closes": [
-          31.76,
           30.25,
           29.74,
           30.62,
@@ -324,10 +323,10 @@
           33.48,
           33.7,
           32.89,
-          32.91
+          32.91,
+          34.53
         ],
         "sma200": [
-          22.29,
           22.36,
           22.43,
           22.49,
@@ -389,14 +388,15 @@
           26.53,
           26.62,
           26.71,
-          26.8
+          26.8,
+          26.9
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "CHTR",
-      "price": 172.35000610351562,
+      "price": 173.13999938964844,
       "score": 31,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -432,7 +432,7 @@
       "indexes": [
         "SPX"
       ],
-      "day_move_pct": -0.65,
+      "day_move_pct": 0.46,
       "flag": {
         "pole_top": 184.38999938964844,
         "pole_low": 124.8499984741211,
@@ -441,14 +441,14 @@
         "flag_low": 169.97000122070312,
         "retrace": 24.2,
         "vol_ratio": 58.8,
-        "trigger": 175.81500549316377,
+        "trigger": 175.81500549316388,
         "started": "2026-12-16",
         "top_date": "2026-12-09"
       },
       "chart_levels": [
         {
           "label": "Trigger",
-          "value": 175.81500549316377,
+          "value": 175.81500549316388,
           "tone": "neutral"
         },
         {
@@ -471,7 +471,7 @@
           },
           {
             "label": "To trigger",
-            "value": "+2.0%",
+            "value": "+1.5%",
             "tone": null
           },
           {
@@ -501,24 +501,23 @@
           },
           {
             "label": "Today volume",
-            "value": "0.9x avg",
+            "value": "0.8x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "1.4% to stop"
+            "value": "1.8% to stop"
           },
           {
             "label": "Today",
-            "value": "-0.6%",
-            "tone": "neg"
+            "value": "+0.5%",
+            "tone": "pos"
           }
         ]
       },
       "rank": 2,
       "history": {
         "dates": [
-          "2026-09-18",
           "2026-09-21",
           "2026-09-22",
           "2026-09-23",
@@ -580,10 +579,10 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-15",
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ],
         "closes": [
-          128.2,
           123.3,
           117.3,
           116.6,
@@ -645,10 +644,10 @@
           175.8,
           174.6,
           173.5,
-          172.4
+          172.4,
+          173.1
         ],
         "sma200": [
-          179.5,
           179.1,
           178.7,
           178.3,
@@ -710,14 +709,15 @@
           154.2,
           153.9,
           153.6,
-          153.3
+          153.3,
+          153.0
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
     },
     {
       "symbol": "PANW",
-      "price": 455.2699890136719,
+      "price": 465.989990234375,
       "score": 17,
       "strategy": "Flag forming",
       "signal_state": "forming",
@@ -754,7 +754,7 @@
         "SPX",
         "QQQ"
       ],
-      "day_move_pct": 3.56,
+      "day_move_pct": 2.35,
       "flag": {
         "pole_top": 481.239990234375,
         "pole_low": 301.2799987792969,
@@ -793,7 +793,7 @@
           },
           {
             "label": "To trigger",
-            "value": "-1.4%",
+            "value": "-3.6%",
             "tone": null
           },
           {
@@ -823,16 +823,16 @@
           },
           {
             "label": "Today volume",
-            "value": "0.8x avg",
+            "value": "0.6x avg",
             "tone": null
           },
           {
             "label": "Risk",
-            "value": "7.6% to stop"
+            "value": "9.8% to stop"
           },
           {
             "label": "Today",
-            "value": "+3.6%",
+            "value": "+2.4%",
             "tone": "pos"
           }
         ]
@@ -840,7 +840,6 @@
       "rank": 3,
       "history": {
         "dates": [
-          "2026-09-18",
           "2026-09-21",
           "2026-09-22",
           "2026-09-23",
@@ -902,10 +901,10 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-15",
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ],
         "closes": [
-          363.6,
           371.8,
           374.6,
           393.3,
@@ -967,10 +966,10 @@
           439.8,
           430.1,
           439.6,
-          455.3
+          455.3,
+          466.0
         ],
         "sma200": [
-          240.6,
           241.5,
           242.4,
           243.4,
@@ -1032,7 +1031,8 @@
           299.6,
           301.0,
           302.5,
-          304.0
+          304.0,
+          305.5
         ]
       },
       "reasoning": "[reasoning unavailable: API error 400]"
